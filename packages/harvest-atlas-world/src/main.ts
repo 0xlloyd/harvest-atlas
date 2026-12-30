@@ -19,6 +19,7 @@ import {
   seasonName,
   step,
 } from './season';
+import { cropPath, regionPath } from './pages';
 import './style.css';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -316,6 +317,11 @@ function cropFacts(entry: SeasonEntry) {
   return `${strip(entry)}<ul class="levels">${rows.join('')}</ul>${entry.note ? `<p>${esc(entry.note)}</p>` : ''}<p>${CONFIDENCE[entry.confidence]}</p><h3>Sources</h3><ul class="sources">${sources.join('')}</ul>`;
 }
 
+/** On the public site, a link to the readable page for what is on show. Absent anywhere else. */
+const site = document.querySelector<HTMLMetaElement>('meta[name="atlas-pages"]')?.content;
+const pageLink = (path: string, text: string) =>
+  site === undefined ? '' : `<p><a href="${esc(site + path)}">${esc(text)}</a></p>`;
+
 const back = (label: string, attrs: string) =>
   `<button type="button" class="back" ${attrs}><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${esc(label)}</button>`;
 
@@ -339,7 +345,8 @@ function regionPanel(r: Region) {
     ${total ? '' : '<p class="note">Nothing in our sources is harvested here this month.</p>'}
     ${group('From storage', now.storage, r, 'stored')}
     ${marksPeak(r.code) ? '' : '<p class="note">The sources here say when crops are in season, but not which months are best.</p>'}
-    ${kids.length ? `<h3>Look closer</h3><p class="chips">${kids.map((k) => `<button type="button" data-region="${k.code}">${esc(k.name)}</button>`).join('')}</p>` : ''}`;
+    ${kids.length ? `<h3>Look closer</h3><p class="chips">${kids.map((k) => `<button type="button" data-region="${k.code}">${esc(k.name)}</button>`).join('')}</p>` : ''}
+    ${own ? pageLink(regionPath(r), `The full calendar for ${r.name}`) : ''}`;
 }
 
 function regionCropPanel(r: Region, id: string) {
@@ -369,7 +376,8 @@ function cropPanel(id: string) {
         const level = levelIn(entry, state.month);
         return `<li><button type="button" data-region="${p.code}" data-with="${id}"><span class="${level && level !== 'storage' ? 'yes' : ''}">${esc(p.name)}</span>${strip(entry)}<em class="sr">${level ? LEVEL_TEXT[level] : 'Out of season'}</em></button></li>`;
       })
-      .join('')}</ul>`;
+      .join('')}</ul>
+    ${pageLink(cropPath(id), 'Sources and notes for every place')}`;
 }
 
 function worldPanel() {
@@ -385,6 +393,7 @@ function worldPanel() {
         return `<li class="${p.parent ? 'sub' : ''}"><button type="button" data-region="${p.code}"><span>${esc(p.name)}</span><i style="--w:${n / top}"></i><b>${n}</b></button></li>`;
       })
       .join('')}</ul>
+    ${pageLink('in-season/', 'Read every calendar as a page')}
     <p class="note">Paler land has no calendar yet. Seasons cover local growing only, never imports, and shift with the weather and the farm. Open data from <a href="https://github.com/0xlloyd/harvest-atlas" target="_blank" rel="noopener">Harvest Atlas</a>, CC BY 4.0.</p>`;
 }
 

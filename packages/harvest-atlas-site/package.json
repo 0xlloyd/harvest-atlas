@@ -1,0 +1,25 @@
+{
+  "name": "harvest-atlas-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The public Harvest Atlas site: the globe, plus a readable page for every place, month and crop.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "harvest-atlas": "workspace:^",
+    "harvest-atlas-world": "workspace:^"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^5.2.0",
+    "@fontsource/bagel-fat-one": "^5.2.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.5"
+  }
+}

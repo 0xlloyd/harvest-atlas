@@ -213,6 +213,31 @@ importers:
         specifier: ^5.0.5
         version: 5.1.2(@types/node@24.19.4)(vite@8.3.8(@types/node@24.19.4))
 
+  packages/harvest-atlas-site:
+    dependencies:
+      harvest-atlas:
+        specifier: workspace:^
+        version: link:../harvest-atlas
+      harvest-atlas-world:
+        specifier: workspace:^
+        version: link:../harvest-atlas-world
+    devDependencies:
+      '@fontsource-variable/figtree':
+        specifier: ^5.2.0
+        version: 5.3.1
+      '@fontsource/bagel-fat-one':
+        specifier: ^5.2.0
+        version: 5.3.1
+      typescript:
+        specifier: ~6.0.3
+        version: 6.0.3
+      vite:
+        specifier: ^8.0.0
+        version: 8.3.8(@types/node@24.19.4)
+      vitest:
+        specifier: ^5.0.5
+        version: 5.1.2(@types/node@24.19.4)(vite@8.3.8(@types/node@24.19.4))
+
   packages/harvest-atlas-world:
     dependencies:
       d3-geo:
