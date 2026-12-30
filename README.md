@@ -27,6 +27,17 @@ findProduce('capsicum'); // [{ id: 'pepper', … }]
 
 The raw bundle is at `harvest-atlas/data.json`, and the source files are plain JSON in [`data/`](data), described by the JSON Schemas in [`schema/`](schema).
 
+## See the world
+
+[`packages/harvest-atlas-world`](packages/harvest-atlas-world) is an animated globe over the same data. Play the year and watch crops come and go, land in a region to see what is growing there, or follow one crop around the world.
+
+```sh
+pnpm install && pnpm build
+pnpm --filter harvest-atlas-world dev
+```
+
+`pnpm build` writes it to one self-contained file, `packages/harvest-atlas-world/dist/index.html`, which works on any static host and makes no network calls.
+
 ## Ask an agent
 
 `harvest-atlas-mcp` is a [Model Context Protocol](https://modelcontextprotocol.io) server, so Claude, ChatGPT and other agents can answer "what's in season here?" from this data. It runs on your machine, stores nothing, and makes no network calls.

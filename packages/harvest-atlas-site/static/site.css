@@ -1,0 +1,258 @@
+@font-face {
+  font-family: 'Bagel Fat One';
+  font-display: swap;
+  src: url('bagel-fat-one-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Figtree Variable';
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('figtree-latin-wght-normal.woff2') format('woff2');
+}
+/* The globe's palette, so moving between the two feels like one place. */
+:root {
+  color-scheme: light;
+  --ink: #2b1233;
+  --soft: #6a5570;
+  --line: #e9e1ec;
+  --peak: #e8402a;
+  --available: #ffb52e;
+  --storage: #b9a6d6;
+  --none: #f1ecf3;
+  --display: 'Bagel Fat One', 'Arial Rounded MT Bold', system-ui, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font:
+    17px/1.55 'Figtree Variable',
+    system-ui,
+    sans-serif;
+}
+header {
+  background: #bfbcea;
+}
+header nav,
+main,
+footer {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 20px;
+  padding-block: 12px;
+}
+header a {
+  display: inline-block;
+  padding: 8px 0;
+  font-weight: 650;
+  text-decoration: none;
+}
+header span a {
+  margin-left: 20px;
+}
+header span a:first-child {
+  margin-left: 0;
+}
+header a:hover {
+  text-decoration: underline;
+}
+.brand {
+  font: 400 24px/1.2 var(--display);
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 12px;
+  top: 12px;
+  padding: 8px 14px;
+  background: #fff;
+}
+main {
+  padding-block: 28px 56px;
+}
+h1 {
+  margin: 8px 0 12px;
+  font: 400 clamp(34px, 6vw, 56px) / 1.08 var(--display);
+  text-wrap: balance;
+}
+h2 {
+  margin: 40px 0 12px;
+  font-size: 23px;
+  line-height: 1.25;
+}
+p {
+  max-width: 68ch;
+}
+.lead {
+  font-size: 21px;
+  line-height: 1.45;
+}
+.note,
+footer,
+.cards p {
+  color: var(--soft);
+}
+.crumbs ol,
+.chips,
+.cards,
+.sources {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.crumbs li {
+  display: inline;
+}
+.crumbs li + li::before {
+  content: '/';
+  margin: 0 8px;
+  color: var(--soft);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips a,
+.turn a,
+.big {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 99px;
+  background: var(--none);
+  font-weight: 600;
+  text-decoration: none;
+}
+.big {
+  background: var(--ink);
+  color: #fff;
+}
+.chips a:hover,
+.turn a:hover {
+  background: var(--available);
+}
+.big:hover {
+  text-decoration: underline;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 18px 24px;
+}
+.cards li {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.cards a {
+  font-weight: 650;
+}
+.cards p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.hero {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.hero img {
+  flex: none;
+}
+.turn {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 40px;
+}
+.sources li {
+  margin: 8px 0;
+  max-width: 76ch;
+  overflow-wrap: anywhere;
+}
+.key i {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin: 0 6px 0 14px;
+  border-radius: 4px;
+  vertical-align: -1px;
+}
+.key i:first-child {
+  margin-left: 0;
+}
+.scroll {
+  position: relative;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: separate;
+  border-spacing: 2px 4px;
+  font-size: 15px;
+}
+thead th {
+  font-weight: 600;
+  color: var(--soft);
+}
+th:first-child {
+  position: sticky;
+  left: 0;
+  padding-right: 12px;
+  background: #fff;
+  text-align: left;
+}
+abbr {
+  text-decoration: none;
+}
+td {
+  width: 6.4%;
+  height: 26px;
+  border-radius: 5px;
+}
+.peak {
+  background: var(--peak);
+}
+.available {
+  background: var(--available);
+}
+.storage {
+  background: var(--storage);
+}
+.none {
+  background: var(--none);
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+footer {
+  padding-block: 24px 48px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
