@@ -1,0 +1,109 @@
+{
+  "region": "GE",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low",
+      "note": "Probably from store after December."
+    },
+    {
+      "produce": "apricot",
+      "available": [6, 7, 8],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "feijoa",
+      "available": [11, 12, 1],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "fig",
+      "available": [8, 9, 10],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lemon",
+      "available": [12, 1, 2],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [11, 12, 1, 2],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [12, 1, 2],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low",
+      "note": "Probably from store after December."
+    },
+    {
+      "produce": "persimmon",
+      "available": [10, 11, 12],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11, 12],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "quince",
+      "available": [10, 11, 12, 1],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [4, 5, 6],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [7, 8, 9],
+      "sources": ["ge-madloba-fruits"],
+      "confidence": "low"
+    }
+  ]
+}

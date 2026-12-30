@@ -1,0 +1,110 @@
+{
+  "region": "CN",
+  "entries": [
+    {
+      "produce": "apricot",
+      "available": [6, 7, 8],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "aubergine",
+      "available": [6, 7, 8],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "butternut-squash",
+      "available": [9, 10, 11],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "chinese-cabbage",
+      "available": [12, 1, 2, 3],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "daikon",
+      "available": [12, 1, 2, 3],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "dragon-fruit",
+      "available": [6, 7, 8],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "ginger",
+      "available": [4, 5],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "longan",
+      "available": [6, 7, 8],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "loquat",
+      "available": [4, 5],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "lychee",
+      "available": [6, 7, 8],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "mandarin",
+      "available": [12, 1, 2, 3],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "nashi",
+      "available": [9, 10, 11],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "peach",
+      "available": [9, 10, 11],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "persimmon",
+      "available": [12, 1, 2, 3],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    },
+    {
+      "produce": "rhubarb",
+      "available": [4, 5],
+      "sources": ["cn-beijing-kids-seasonal"],
+      "confidence": "low",
+      "note": "A Beijing market guide by season. China is far too large for one calendar, so treat this as a rough guide."
+    }
+  ]
+}

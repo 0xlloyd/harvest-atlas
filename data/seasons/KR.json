@@ -1,0 +1,66 @@
+{
+  "region": "KR",
+  "entries": [
+    {
+      "produce": "blueberry",
+      "available": [6, 7],
+      "sources": ["kr-zuzu-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "fig",
+      "available": [8, 9, 10],
+      "sources": ["kr-zuzu-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10, 11, 12],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mandarin",
+      "available": [11, 12, 1],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "melon",
+      "available": [5, 6, 7],
+      "sources": ["kr-zuzu-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [7, 8, 9],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10, 11],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "persimmon",
+      "available": [10, 11],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "peak": [2, 3, 4],
+      "available": [12, 1, 5],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "watermelon",
+      "available": [6, 7, 8],
+      "sources": ["kr-creatrip-fruits", "kr-zuzu-fruits"],
+      "confidence": "medium"
+    }
+  ]
+}

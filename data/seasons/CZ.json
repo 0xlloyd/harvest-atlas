@@ -1,0 +1,61 @@
+{
+  "region": "CZ",
+  "entries": [
+    {
+      "produce": "apricot",
+      "available": [7, 8],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "broccoli",
+      "available": [6, 7, 8, 9],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "chard",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "grape",
+      "available": [9, 10],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "lettuce",
+      "available": [5, 6, 7, 8],
+      "sources": ["cz-ec-calendar", "cz-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    }
+  ]
+}

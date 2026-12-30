@@ -1,0 +1,59 @@
+{
+  "region": "MX",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "melon",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "available": [5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pineapple",
+      "available": [12, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [2, 3, 4, 5, 6, 7, 8, 9],
+      "sources": ["mx-food-and-pleasure"],
+      "confidence": "low"
+    }
+  ]
+}

@@ -2,13 +2,20 @@
 
 When fruit and vegetables are grown locally, by country and region, with a source for every season.
 
-- **78 kinds of produce**, named in British, American and Australian English and in French.
+- **111 kinds of produce**, named in British, American and Australian English and in French.
 - **Peak, available and storage months.** "Apples: peak September–October, from storage until March."
 - **Regions, not just countries.** Florida isn't Maine. A region's own calendar overrides its country's; anything it doesn't cover falls back to the country.
 - **Every entry is sourced**, with a confidence level: `high` when independent sources agree, `medium` for one good source, `low` otherwise.
 - **Open:** data under CC BY 4.0, code under MIT.
 
-Countries so far: United Kingdom, Ireland, France, United States, Australia. More countries are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+67 countries so far. Depth varies a lot: some have fifty crops, some only four. More are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md) and the [known gaps](docs/known-gaps.md).
+
+- **Europe:** Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Russia, Slovakia, Spain, Sweden, Switzerland, United Kingdom
+- **Asia:** Bangladesh, Cambodia, China, Georgia, India, Indonesia, Iran, Israel, Japan, Laos, Malaysia, Pakistan, Philippines, Saudi Arabia, South Korea, Sri Lanka, Taiwan, Thailand, Türkiye, Uzbekistan, Vietnam
+- **Africa:** Egypt, Ghana, Kenya, Morocco, Nigeria, South Africa, Uganda
+- **North America:** Canada (Ontario only), Mexico, United States
+- **South America:** Argentina, Brazil, Chile, Colombia, Peru
+- **Oceania:** Australia, New Zealand
 
 ## Use the data
 

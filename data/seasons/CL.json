@@ -1,0 +1,75 @@
+{
+  "region": "CL",
+  "entries": [
+    {
+      "produce": "apple",
+      "peak": [3, 4, 5],
+      "available": [2, 6, 7],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "avocado",
+      "peak": [9, 10, 11, 12],
+      "available": [8, 1],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blueberry",
+      "peak": [11, 12, 1],
+      "available": [10, 2],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cherry",
+      "peak": [11, 12, 1],
+      "available": [10],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "peak": [12, 1, 2, 3],
+      "available": [11, 4],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "kiwi",
+      "peak": [4, 5, 6],
+      "available": [3, 7],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "peak": [6, 7, 8, 9],
+      "available": [5, 10],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "nectarine",
+      "peak": [12, 1, 2],
+      "available": [11, 3],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "peak": [2, 3, 4],
+      "available": [5, 6],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    },
+    {
+      "produce": "plum",
+      "peak": [12, 1, 2, 3],
+      "available": [11, 4],
+      "sources": ["cl-trackberry-chile"],
+      "confidence": "low"
+    }
+  ]
+}

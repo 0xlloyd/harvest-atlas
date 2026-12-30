@@ -1,0 +1,297 @@
+{
+  "region": "NL",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "apricot",
+      "available": [6],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "artichoke",
+      "available": [6, 7, 8, 9],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "asparagus",
+      "available": [4, 5, 6],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "aubergine",
+      "available": [7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "beetroot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "blackberry",
+      "available": [7, 8, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blueberry",
+      "available": [6, 7, 8],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broad-bean",
+      "available": [6, 7],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broccoli",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cabbage",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 4],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celeriac",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [7, 8, 9, 10, 11],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chard",
+      "available": [4, 8],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7, 8],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chicory",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "fennel",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [11, 12, 1],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kale",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kohlrabi",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "leek",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "lettuce",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "parsnip",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [5, 6, 7],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pepper",
+      "available": [7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pumpkin",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "quince",
+      "available": [9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "red-cabbage",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "redcurrant",
+      "available": [6, 7, 8],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rhubarb",
+      "available": [4, 5, 6],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rocket",
+      "available": [6, 7, 8, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spinach",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "swede",
+      "available": [11, 12, 1, 2],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "tomato",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "turnip",
+      "available": [1, 2, 3, 4, 5, 6],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "watercress",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11, 12, 1],
+      "sources": ["nl-greenpeace-seizoensgids"],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "region": "NG",
+  "entries": [
+    {
+      "produce": "carrot",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cucumber",
+      "available": [1, 2, 3, 4, 5, 8],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "ginger",
+      "available": [9, 10],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "guava",
+      "available": [2, 3, 8, 9],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "jackfruit",
+      "available": [5],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lime",
+      "available": [10, 11, 12, 1],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [1, 2, 3, 4, 5, 6, 8, 9],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [10, 11, 12, 1],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "passionfruit",
+      "available": [1, 2, 3, 5, 6, 8, 9, 10, 11],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "soursop",
+      "available": [5, 6, 7, 8, 10, 12, 1, 2, 3],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "star-apple",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low",
+      "note": "The African star apple, agbalumo."
+    },
+    {
+      "produce": "sugar-apple",
+      "available": [8, 9, 2],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    },
+    {
+      "produce": "tomato",
+      "available": [8, 9, 12, 1],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low",
+      "note": "Recorded in Jos."
+    },
+    {
+      "produce": "yam",
+      "available": [8, 9, 10],
+      "sources": ["ng-kitchen-butterfly-2018"],
+      "confidence": "low"
+    }
+  ]
+}

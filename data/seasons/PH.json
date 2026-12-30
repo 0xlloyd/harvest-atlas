@@ -1,0 +1,119 @@
+{
+  "region": "PH",
+  "entries": [
+    {
+      "produce": "avocado",
+      "available": [6, 7, 8, 9],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "durian",
+      "available": [8, 9, 10, 11],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "guava",
+      "available": [6, 7, 8],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "jackfruit",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mandarin",
+      "available": [11, 12, 1, 2],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mango",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mangosteen",
+      "available": [6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "orange",
+      "available": [11, 12, 1, 2],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pineapple",
+      "available": [3, 4, 5, 6],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pomelo",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rambutan",
+      "available": [6, 7, 8, 9],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sapodilla",
+      "available": [4, 5, 6, 7, 8, 9],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "soursop",
+      "available": [5, 6],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "star-apple",
+      "available": [12, 1, 2, 3, 4],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sugar-apple",
+      "available": [7, 8, 9],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "tamarind",
+      "available": [7, 8, 9, 10, 11, 12],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "wax-apple",
+      "available": [4, 5, 6, 7],
+      "sources": ["ph-fruitlore"],
+      "confidence": "medium"
+    }
+  ]
+}

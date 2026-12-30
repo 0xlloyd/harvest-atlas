@@ -1,0 +1,82 @@
+{
+  "region": "SK",
+  "entries": [
+    {
+      "produce": "apricot",
+      "available": [6, 7],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "asparagus",
+      "available": [4, 5],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "broccoli",
+      "available": [6, 9, 10],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "carrot",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "courgette",
+      "available": [7, 8],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cucumber",
+      "available": [7, 8],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "fig",
+      "available": [6, 7],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "melon",
+      "available": [7, 8],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    },
+    {
+      "produce": "watermelon",
+      "available": [7, 8],
+      "sources": ["sk-ec-calendar", "sk-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole temperate zone; these are the months the country record also has."
+    }
+  ]
+}

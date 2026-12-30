@@ -29,14 +29,39 @@ export function seasonName(month: Month, hemisphere: Region['hemisphere']): Seas
   return m <= 5 ? 'spring' : m <= 8 ? 'summer' : 'autumn';
 }
 
-const COUNTRY_ORDER = ['GB', 'IE', 'FR', 'US', 'AU'];
+export const CONTINENTS = [
+  'Europe',
+  'Asia',
+  'Africa',
+  'North America',
+  'South America',
+  'Oceania',
+] as const;
+export type Continent = (typeof CONTINENTS)[number];
+const COUNTRIES: Record<Continent, string> = {
+  Europe: 'AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IT LT LU LV MT NL PL PT RO RU SE SK',
+  Asia: 'BD CN GE ID IL IN IR JP KH KR LA LK MY PH PK SA TH TR TW UZ VN',
+  Africa: 'EG GH KE MA NG UG ZA',
+  'North America': 'CA MX US',
+  'South America': 'AR BR CL CO PE',
+  Oceania: 'AU NZ',
+};
+const continents = new Map(
+  CONTINENTS.flatMap((c) => COUNTRIES[c].split(' ').map((code) => [code, c] as const)),
+);
+/** The continent a region's country is on. A new country has to be added to the list above. */
+export const continentOf = (r: Region) => continents.get(r.parent ?? r.code);
 
-/** Regions with a calendar of their own: each country, then its regions by name. */
+const countryName = (r: Region) => (r.parent && atlas.getRegion(r.parent)?.name) || r.name;
+const rank = (r: Region) => CONTINENTS.indexOf(continentOf(r)!);
+
+/** Regions with a calendar of their own, by continent: each country, then its regions by name. */
 export const places: Region[] = atlas
   .regionsWithData()
   .sort(
     (a, b) =>
-      COUNTRY_ORDER.indexOf(a.parent ?? a.code) - COUNTRY_ORDER.indexOf(b.parent ?? b.code) ||
+      rank(a) - rank(b) ||
+      countryName(a).localeCompare(countryName(b)) ||
       (a.parent ? 1 : 0) - (b.parent ? 1 : 0) ||
       a.name.localeCompare(b.name),
   );
@@ -81,6 +106,44 @@ export const countIn = (code: string, month: Month) => atlas.inSeason(code, mont
 /** Whether any of a region's sources say which months are best. */
 export const marksPeak = (code: string) =>
   MONTHS.some((m) => atlas.inSeason(code, m, { levels: ['peak'] }).length > 0);
+
+/**
+ * A place's name where it stands alone. The country is added when the name would mislead: Georgia
+ * is a country and a US state, and Ontario is all the atlas has of Canada.
+ */
+export function placeName(r: Region): string {
+  const parent = r.parent ? atlas.getRegion(r.parent) : undefined;
+  const unclear =
+    parent && (!hasOwnData(parent.code) || places.some((p) => p !== r && p.name === r.name));
+  return unclear ? `${r.name}, ${parent.name}` : r.name;
+}
+
+const ALIASES: Record<string, string> = {
+  uk: 'GB',
+  britain: 'GB',
+  'great britain': 'GB',
+  usa: 'US',
+  america: 'US',
+  holland: 'NL',
+  korea: 'KR',
+  turkey: 'TR',
+  'czech republic': 'CZ',
+};
+const plain = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .trim()
+    .toLowerCase()
+    .replace(/^the /, '');
+/** A place by name, for the search box. Places with a calendar win over ones without. */
+export function findPlace(query: string): Region | undefined {
+  const q = plain(query);
+  if (ALIASES[q]) return atlas.getRegion(ALIASES[q]);
+  return q
+    ? [...places, ...atlas.regions()].find((r) => plain(r.name) === q || plain(placeName(r)) === q)
+    : undefined;
+}
 
 /** A crop's calendar in every place that has its own record of it. */
 export function cropPlaces(id: string): Array<{ region: Region; entry: SeasonEntry }> {

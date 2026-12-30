@@ -1,0 +1,21 @@
+[
+  {
+    "id": "tr-yemek-takvim",
+    "title": "Mevsimine göre alışveriş takvimi",
+    "publisher": "Yemek.com",
+    "url": "https://yemek.com/mevsimine-gore-alisveris-takvimi/",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": "tr-peak-season-eufic",
+    "title": "Peak Season Database: months by country",
+    "publisher": "Nunzio Langiulli, from the EUFIC map of seasonal fruit and vegetables in Europe",
+    "url": "https://github.com/NunzioLangiulli/peak-season-database",
+    "kind": "other",
+    "licence": "CC-BY-4.0",
+    "accessed": "2026-12-30",
+    "note": "The country months in this database come from a map by EUFIC, which reserves its rights. The atlas uses them only to confirm another source."
+  }
+]

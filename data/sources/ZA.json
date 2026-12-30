@@ -1,0 +1,22 @@
+[
+  {
+    "id": "za-dineplan-seasonal",
+    "title": "A seasonal guide to fruit and vegetables in South Africa",
+    "publisher": "Dineplan",
+    "url": "https://www.dineplan.com/blog/a-seasonal-guide-to-fruit-and-vegetables-in-south-africa/",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30",
+    "note": "Goes by season, so a crop is listed for whole seasons at a time."
+  },
+  {
+    "id": "za-ecr-seasonal",
+    "title": "Guide: seasonal fruit and vegetables in South Africa",
+    "publisher": "East Coast Radio",
+    "url": "https://www.ecr.co.za/lifestyle/food/guide-seasonal-fruit-and-vegetables-south-africa",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30",
+    "note": "Goes by season."
+  }
+]

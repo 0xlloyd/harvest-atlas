@@ -1,0 +1,47 @@
+{
+  "region": "LV",
+  "entries": [
+    {
+      "produce": "beetroot",
+      "available": [9, 10],
+      "sources": ["lv-ec-calendar", "lv-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "carrot",
+      "available": [9, 10],
+      "sources": ["lv-ec-calendar", "lv-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7],
+      "sources": ["lv-ec-calendar", "lv-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8],
+      "sources": ["lv-ec-calendar", "lv-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "gooseberry",
+      "available": [6, 7, 8],
+      "sources": ["lv-ec-calendar", "lv-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pea",
+      "available": [7, 8],
+      "sources": ["lv-ec-calendar", "lv-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    }
+  ]
+}

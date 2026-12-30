@@ -9,6 +9,7 @@ import {
   marksPeak,
   monthName,
   monthRanges,
+  placeName,
   places,
   regionMonth,
   step,
@@ -30,9 +31,12 @@ const crops = (n: number) => `${n} ${n === 1 ? 'crop' : 'crops'}`;
 const are = (n: number) => (n === 1 ? 'is' : 'are');
 /** The name as it reads mid-sentence: "in the United Kingdom". */
 export const inText = (r: Region) =>
-  (/^United |^Netherlands|^Philippines/.test(r.name) ? 'the ' : '') + r.name;
+  (/^United |^Netherlands|^Philippines/.test(r.name) ? 'the ' : '') + placeName(r);
 const monthPath = (r: Region, m: Month) => `${regionPath(r)}${monthName(m).toLowerCase()}/`;
-const countries = places.filter((p) => !p.parent);
+/** The region above this one, if it has pages. Canada has none, only Ontario does. */
+const parentOf = (r: Region) => places.find((p) => p.code === r.parent);
+/** Every country with a calendar, and any region that stands in for a country without one. */
+const countries = places.filter((p) => !parentOf(p));
 const kidsOf = (r: Region) => places.filter((p) => p.parent === r.code);
 
 const LEVEL = { peak: 'At its best', available: 'In season', storage: 'From storage' } as const;
@@ -158,7 +162,7 @@ ${o.body}
   // Pages --------------------------------------------------------------------------------------
 
   function regionCrumbs(r: Region): Crumb[] {
-    const parent = r.parent ? atlas.getRegion(r.parent) : undefined;
+    const parent = parentOf(r);
     return [
       ...(parent ? regionCrumbs(parent) : [['in-season/', 'Places'] as Crumb]),
       [regionPath(r), r.name],
@@ -173,7 +177,7 @@ ${o.body}
       list.format(items.map((i) => cropName(i.produce.id, r).name));
     const where = inText(r);
     const month = monthName(m);
-    const parent = r.parent ? atlas.getRegion(r.parent) : undefined;
+    const parent = parentOf(r);
     const borrowed = all.filter((i) => i.region !== r.code).length;
     const stored = now.storage.length
       ? growing.length
@@ -182,7 +186,7 @@ ${o.body}
       : '';
     const lead = `${growing.length ? crops(growing.length) : 'No crops'} ${are(growing.length)} in season in ${where} in ${month}${stored}.`;
     const pick = (growing.length ? growing : now.storage).slice(0, 4);
-    const elsewhere = (r.parent ? kidsOf(parent!) : countries).filter((p) => p.code !== r.code);
+    const elsewhere = (parent ? kidsOf(parent) : countries).filter((p) => p.code !== r.code);
     return page(monthPath(r, m), {
       title: `What’s in season in ${where} in ${month}`,
       description: `${lead}${pick.length ? ` Look for ${names(pick)}.` : ''} Every month is sourced.`,
@@ -197,7 +201,7 @@ ${cards(now.peak.length ? 'Also in season' : 'In season', now.available, r)}
 ${cards('From storage', now.storage, r)}
 ${marksPeak(r.code) ? '' : '<p class="note">The sources here say when crops are in season, but not which months are best.</p>'}
 <nav class="turn" aria-label="Months">${link(monthPath(r, step(m, -1)), monthName(step(m, -1)), ' rel="prev"')}${link(regionPath(r), 'Whole year')}${link(monthPath(r, step(m, 1)), monthName(step(m, 1)), ' rel="next"')}</nav>
-${elsewhere.length ? `<h2>${month} elsewhere</h2>${chips(elsewhere.map((p) => link(monthPath(p, m), `${p.name}: ${countIn(p.code, m)}`)))}` : ''}
+${elsewhere.length ? `<h2>${month} elsewhere</h2>${chips(elsewhere.map((p) => link(monthPath(p, m), `${placeName(p)}: ${countIn(p.code, m)}`)))}` : ''}
 ${sourceList(all.flatMap((i) => i.sources))}`,
     });
   }
@@ -212,7 +216,7 @@ ${sourceList(all.flatMap((i) => i.sources))}`,
       })
       .sort((a, b) => a.name.localeCompare(b.name));
     const own = rows.filter((x) => x.s.region === r.code).length;
-    const parent = r.parent ? atlas.getRegion(r.parent) : undefined;
+    const parent = parentOf(r);
     const counts = MONTHS.map((m) => countIn(r.code, m));
     const best = MONTHS[counts.indexOf(Math.max(...counts))]!;
     const kids = kidsOf(r);
@@ -247,7 +251,7 @@ ${sourceList(rows.flatMap((x) => x.s.sources))}`,
     const others = [
       ...new Set((['en-US', 'en-AU', 'fr-FR'] as const).map((l) => atlas.nameOf(id, l, 'one'))),
     ].filter((n): n is string => Boolean(n) && n !== one);
-    const top = found.filter(({ region }) => !region.parent);
+    const top = found.filter(({ region }) => !parentOf(region));
     const growing = ({ entry }: (typeof found)[number]) =>
       MONTHS.filter((m) => entry.peak?.includes(m) || entry.available?.includes(m));
     const say = (f: (typeof found)[number]) =>
@@ -265,14 +269,14 @@ ${table(
   'Place',
   found.map(
     ({ region: r, entry }) =>
-      `<tr><th scope="row">${link(regionPath(r), r.name)}</th>${months(entry)}</tr>`,
+      `<tr><th scope="row">${link(regionPath(r), placeName(r))}</th>${months(entry)}</tr>`,
   ),
 )}
 <h2>How sure we are</h2>
 <ul class="sources">${found
         .map(
           ({ region: r, entry }) =>
-            `<li><strong>${esc(r.name)}.</strong> ${CONFIDENCE[entry.confidence]}.${entry.note ? ` ${esc(entry.note)}` : ''}</li>`,
+            `<li><strong>${esc(placeName(r))}.</strong> ${CONFIDENCE[entry.confidence]}.${entry.note ? ` ${esc(entry.note)}` : ''}</li>`,
         )
         .join('')}</ul>
 ${sourceList(found.flatMap(({ entry }) => entry.sources))}`,
@@ -282,12 +286,12 @@ ${sourceList(found.flatMap(({ entry }) => entry.sources))}`,
   function placesPage(): Page {
     return page('in-season/', {
       title: 'What’s in season, by place',
-      description: `Local fruit and vegetable calendars for ${list.format(countries.map(inText).slice(0, 6))}, by region and month.`,
+      description: `Local fruit and vegetable calendars for ${countries.length} countries, by place and month.`,
       body: `<p class="lead">Choose a place to see what is grown there each month.</p>
 ${countries
   .map(
     (c) =>
-      `<h2>${link(regionPath(c), c.name)}</h2>${chips([...kidsOf(c).map((k) => link(regionPath(k), k.name)), ...(kidsOf(c).length ? [] : MONTHS.map((m) => link(monthPath(c, m), monthName(m))))])}`,
+      `<h2>${link(regionPath(c), placeName(c))}</h2>${chips([...kidsOf(c).map((k) => link(regionPath(k), k.name)), ...(kidsOf(c).length ? [] : MONTHS.map((m) => link(monthPath(c, m), monthName(m))))])}`,
   )
   .join('')}`,
     });
@@ -326,7 +330,7 @@ ${countries
       license: 'https://creativecommons.org/licenses/by/4.0/',
       isAccessibleForFree: true,
       creator: { '@type': 'Organization', name: 'Harvest Atlas', url: REPO },
-      spatialCoverage: countries.map((c) => c.name),
+      spatialCoverage: countries.map(placeName),
       distribution: [
         {
           '@type': 'DataDownload',

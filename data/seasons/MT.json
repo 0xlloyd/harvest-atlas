@@ -1,0 +1,117 @@
+{
+  "region": "MT",
+  "entries": [
+    {
+      "produce": "apricot",
+      "available": [5, 6, 7],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "artichoke",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "asparagus",
+      "available": [3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "broad-bean",
+      "available": [3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "broccoli",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "chard",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has. Listed for every month, so stored or protected crops are probably included."
+    },
+    {
+      "produce": "fig",
+      "available": [6, 7],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "grapefruit",
+      "available": [12, 1, 2, 3, 4],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "lettuce",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "nectarine",
+      "available": [6, 7, 8],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "orange",
+      "available": [12, 1, 2, 3, 4],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pea",
+      "available": [3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "plum",
+      "available": [6, 7, 8],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "spinach",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    },
+    {
+      "produce": "strawberry",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["mt-ec-calendar", "mt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole Mediterranean zone; these are the months the country record also has."
+    }
+  ]
+}

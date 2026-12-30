@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nz-fruitlore",
+    "title": "Fruit season data",
+    "publisher": "FruitLore, from 5+ A Day",
+    "url": "https://fruitlore.com/data/",
+    "kind": "nonprofit",
+    "licence": "free reuse with credit",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": "nz-pickyourown",
+    "title": "New Zealand crop calendar",
+    "publisher": "PickYourOwn.org",
+    "url": "https://www.pickyourown.org/NZharvestcalendar.htm",
+    "kind": "other",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  }
+]

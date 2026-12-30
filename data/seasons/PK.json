@@ -1,0 +1,113 @@
+{
+  "region": "PK",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [7, 8, 9, 10],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "apricot",
+      "available": [4, 5],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "avocado",
+      "available": [12, 1, 2],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "clementine",
+      "available": [11, 12, 1],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "date",
+      "available": [7, 8, 9],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [12, 1, 2],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "guava",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "kiwi",
+      "available": [10, 11, 12],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lemon",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lime",
+      "available": [9, 10, 11, 12, 1],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [12, 1, 2, 3],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [12, 1, 2],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "available": [8, 9, 10, 11, 12],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "persimmon",
+      "available": [10, 11, 12, 1],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11, 12, 1],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomelo",
+      "available": [12, 1, 2],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sapodilla",
+      "available": [11, 12, 1, 2],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [10, 11, 12, 1],
+      "sources": ["pk-pure-people-fruits"],
+      "confidence": "low"
+    }
+  ]
+}

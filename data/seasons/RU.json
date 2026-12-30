@@ -1,0 +1,209 @@
+{
+  "region": "RU",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [7, 8, 9, 10],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "apricot",
+      "available": [7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "asparagus",
+      "available": [4, 5, 6],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "aubergine",
+      "available": [7, 8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "beetroot",
+      "available": [6, 9, 10],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blackberry",
+      "available": [8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blueberry",
+      "available": [7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cabbage",
+      "available": [5, 6, 8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "carrot",
+      "available": [6, 8, 9],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cherry",
+      "available": [6],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cranberry",
+      "available": [9],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "gooseberry",
+      "available": [7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [9],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "kohlrabi",
+      "available": [7, 8, 9],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "melon",
+      "available": [8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "nectarine",
+      "available": [7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "available": [8, 9, 10],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pepper",
+      "available": [7, 8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "potato",
+      "available": [8, 9, 10],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pumpkin",
+      "available": [9, 10, 11],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "quince",
+      "available": [8, 9, 10],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "radish",
+      "available": [5],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "raspberry",
+      "available": [7, 8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "redcurrant",
+      "available": [6, 7],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "rhubarb",
+      "available": [3, 4, 5],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [6],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [8, 10],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "turnip",
+      "available": [9],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [8],
+      "sources": ["ru-tj-sezon"],
+      "confidence": "low"
+    }
+  ]
+}

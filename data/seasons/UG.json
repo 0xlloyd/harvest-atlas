@@ -1,0 +1,37 @@
+{
+  "region": "UG",
+  "entries": [
+    {
+      "produce": "aubergine",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ug-ffp-availability"],
+      "confidence": "low",
+      "note": "White African aubergines."
+    },
+    {
+      "produce": "avocado",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "sources": ["ug-ffp-availability"],
+      "confidence": "low",
+      "note": "Hass avocados."
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ug-ffp-availability"],
+      "confidence": "low"
+    },
+    {
+      "produce": "chilli",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ug-ffp-availability"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ug-ffp-availability"],
+      "confidence": "low"
+    }
+  ]
+}

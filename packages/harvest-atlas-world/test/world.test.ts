@@ -3,9 +3,12 @@ import { describe, expect, it } from 'vitest';
 import { drawn, svgOf } from '../src/art';
 import raw from '../src/geo.json';
 import {
+  CONTINENTS,
+  continentOf,
   countIn,
   cropName,
   cropPlaces,
+  findPlace,
   monthRanges,
   parseHash,
   places,
@@ -62,6 +65,27 @@ describe('seasons', () => {
     expect(found.length).toBeGreaterThan(5);
     for (const { region } of found)
       expect(atlas.seasonOf('strawberry', region.code)?.region).toBe(region.code);
+  });
+});
+
+describe('the whole world', () => {
+  it('puts every place on a continent, with regions under their country', () => {
+    expect(places.filter((p) => !continentOf(p)).map((p) => p.code)).toEqual([]);
+    expect(new Set(places.map(continentOf))).toEqual(new Set(CONTINENTS));
+    const codes = places.map((p) => p.code);
+    expect(codes.indexOf('US-CA')).toBeGreaterThan(codes.indexOf('US'));
+    expect(codes.indexOf('US-CA')).toBeLessThan(codes.indexOf('AR'));
+  });
+
+  it('finds places by the names people type', () => {
+    expect(findPlace('japan')?.code).toBe('JP');
+    expect(findPlace('The Netherlands')?.code).toBe('NL');
+    expect(findPlace('Turkey')?.code).toBe('TR');
+    expect(findPlace('la reunion')?.code).toBe('FR-974');
+    expect(findPlace('Georgia')?.code).toBe('GE');
+    expect(findPlace('Georgia, United States')?.code).toBe('US-GA');
+    expect(findPlace('tomato')).toBeUndefined();
+    expect(findPlace('')).toBeUndefined();
   });
 });
 

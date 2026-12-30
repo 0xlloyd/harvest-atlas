@@ -48,7 +48,7 @@ const far = load('ne_110m_admin_0_countries').map((f) => ({
 const france = far.find((f) => f.id === 'FR').g;
 france.coordinates = france.coordinates.filter((c) => c[0][0][0] > -10);
 
-// Regions the atlas knows, in detail, plus their neighbours so borders meet.
+// Regions the atlas knows, in detail. These five countries are drawn from their regions.
 const units = load('ne_50m_admin_0_map_units');
 const NATIONS = {
   ENG: 'GB-ENG',
@@ -58,10 +58,30 @@ const NATIONS = {
   IRL: 'IE',
   FXX: 'FR',
 };
+const BY_REGION = new Set(['GB', 'IE', 'FR', 'US', 'AU']);
 const near = [];
 for (const f of units) {
   const code = NATIONS[f.properties.GU_A3];
   if (code) near.push({ id: code, g: tidy(f.geometry, 2, 1e-7) });
+}
+// Every other country, whole. Some come as several units: Belgium's regions, Portugal's islands.
+const whole = new Map();
+for (const f of units) {
+  const code = f.properties.ISO_A2_EH;
+  const id = /^[A-Z]{2}$/.test(code) ? code : f.properties.ADM0_A3;
+  if (BY_REGION.has(id)) continue;
+  const { type, coordinates } = f.geometry;
+  whole.set(id, [...(whole.get(id) ?? []), ...(type === 'Polygon' ? [coordinates] : coordinates)]);
+}
+const around = [];
+for (const [id, coordinates] of whole) {
+  const g = { type: 'MultiPolygon', coordinates };
+  if (codes.has(id)) {
+    const all = tidy(g, 2, 0);
+    const size = geoArea({ type: 'Polygon', coordinates: all.coordinates[0] });
+    // Canada shows only as the ground around its provinces, so its coast can be coarser.
+    near.push({ id, g: tidy(g, id === 'CA' ? 1 : 2, Math.min(3e-6, size * 2e-3)) });
+  } else if (id !== 'AQ') around.push({ id, g: tidy(g, 1, 3e-6) });
 }
 for (const f of load('ne_50m_admin_1_states_provinces')) {
   const code = f.properties.iso_3166_2;
@@ -69,12 +89,6 @@ for (const f of load('ne_50m_admin_1_states_provinces')) {
 }
 const reunion = load('ne_10m_admin_0_map_subunits').find((f) => f.properties.SU_A3 === 'REU');
 near.push({ id: 'FR-974', g: tidy(reunion.geometry, 3, 0) });
-
-const NEIGHBOURS =
-  'BEL LUX NLD DEU CHE ITA ESP PRT AND MCO AUT DNK NOR CAN MEX CUB BHS GTM BLZ CZE IMN MUS';
-const around = units
-  .filter((f) => NEIGHBOURS.split(' ').includes(f.properties.ADM0_A3))
-  .map((f) => ({ id: f.properties.ISO_A2, g: tidy(f.geometry, 2, 3e-6) }));
 
 // Places for crops to grow: points spread evenly inside each region, best spread first.
 function spread(polygons, count, seed) {
@@ -115,7 +129,7 @@ const polysOf = (test) =>
       return all.filter((p) => geoArea(p) > biggest * 0.05);
     });
 const FAR_OFF = ['US-AK', 'US-HI', 'FR-974'];
-for (const cc of ['GB', 'IE', 'FR', 'US', 'AU'])
+for (const cc of BY_REGION)
   slots[cc] = spread(
     polysOf((id) => (id === cc || id.startsWith(cc + '-')) && !FAR_OFF.includes(id)),
     40,

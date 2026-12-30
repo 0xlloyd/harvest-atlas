@@ -1,0 +1,49 @@
+{
+  "region": "IN",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [7, 8, 9, 10, 11],
+      "sources": ["in-desagri-harvest"],
+      "confidence": "medium",
+      "note": "Himachal Pradesh, Uttarakhand, and Jammu and Kashmir."
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["in-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [1, 2, 3, 4, 5],
+      "sources": ["in-desagri-harvest"],
+      "confidence": "medium",
+      "note": "Maharashtra and Karnataka."
+    },
+    {
+      "produce": "jackfruit",
+      "available": [4, 5, 6],
+      "sources": ["in-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lychee",
+      "available": [5, 6],
+      "sources": ["in-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mango",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["in-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [12, 1, 2, 3, 4, 6, 7, 8, 9],
+      "sources": ["in-fruitlore"],
+      "confidence": "medium"
+    }
+  ]
+}

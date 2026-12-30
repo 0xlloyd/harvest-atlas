@@ -1,0 +1,54 @@
+{
+  "region": "AR",
+  "entries": [
+    {
+      "produce": "apple",
+      "peak": [2, 3, 4, 5, 6],
+      "available": [7],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blueberry",
+      "peak": [9, 10, 11],
+      "available": [8, 12],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cherry",
+      "peak": [11, 12, 1],
+      "available": [10],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    },
+    {
+      "produce": "garlic",
+      "peak": [11, 12, 1, 2, 3],
+      "available": [4, 10],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lemon",
+      "peak": [4, 5, 6, 7, 8, 9],
+      "available": [10, 3],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "peak": [4, 5, 6, 7, 8],
+      "available": [3, 9],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "peak": [1, 2, 3, 4, 5, 6],
+      "available": [7],
+      "sources": ["ar-trackberry-argentina"],
+      "confidence": "low"
+    }
+  ]
+}

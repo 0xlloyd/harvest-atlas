@@ -4,16 +4,20 @@ import { svgOf } from './art';
 import { centreOf, Globe } from './globe';
 import type { Label, Marker } from './globe';
 import {
+  CONTINENTS,
+  continentOf,
   countIn,
   countTypical,
   cropName,
   cropPlaces,
+  findPlace,
   hasOwnData,
   isGrowing,
   marksPeak,
   monthName,
   monthRanges,
   parseHash,
+  placeName,
   places,
   regionMonth,
   seasonName,
@@ -44,32 +48,83 @@ const state = {
 };
 const region = () => (state.region ? atlas.getRegion(state.region) : undefined);
 
-// Where plants stand on the far globe, and which way they lean so neighbours stay apart.
-const STANDS: Array<[code: string, at: [number, number], stalk: [number, number]]> = [
-  ['US-WA', [-120.5, 47.3], [-14, -26]],
-  ['US-CA', [-120, 37], [-22, -20]],
-  ['US-CO', [-105.5, 39], [-4, -30]],
-  ['US-TX', [-99, 31], [-10, -24]],
-  ['US-MI', [-85, 44], [-10, -34]],
-  ['US-FL', [-81.5, 28], [18, -20]],
-  ['US-NY', [-75, 43], [22, -28]],
+// Where plants stand on the far globe when a country's middle is not the best spot, and which way
+// they lean so neighbours stay apart. Listed first come first: they win where there is no room.
+type Stand = [code: string, at?: [number, number] | undefined, stalk?: [number, number]];
+const FIRST: Stand[] = [
   ['IE', [-8, 53.2], [-34, -30]],
-  ['GB', [-2, 54], [10, -52]],
-  ['FR', [2.5, 46.5], [42, 12]],
-  ['FR-974', [55.5, -21.1], [14, -30]],
-  ['AU-WA', [121, -26], [-12, -30]],
+  ['FR', [2.5, 46.5], [-22, -6]],
+  ['GB', [-2, 54], [4, -52]],
+  ['US-CA', [-120, 37], [-22, -20]],
+  ['US-FL', [-81.5, 28], [18, -20]],
+  ['BR'],
+  ['IN'],
+  ['CN'],
   ['AU', [146, -24], [14, -32]],
+  ['ZA'],
+  ['CA-ON', [-85, 50], [-4, -30]],
+  ['MX'],
+  ['JP', undefined, [22, -20]],
+  ['ID', [113, -1], [0, -26]],
+  ['NG'],
+  ['TR', undefined, [16, -20]],
+  ['ES', undefined, [-16, -14]],
+  ['IT', [12.5, 43], [14, -8]],
+  ['SE', undefined, [8, -30]],
+  ['PL', undefined, [30, -22]],
+  ['RU'],
+  ['EG'],
+  ['KE'],
+  ['PH', undefined, [20, -16]],
+  ['PE', undefined, [-20, -18]],
+  ['CO'],
+  ['CL', [-71, -35], [-20, -20]],
+  ['AR', undefined, [18, -22]],
+  ['NZ', undefined, [16, -20]],
+  ['AU-WA', [121, -26], [-12, -30]],
+  ['SA'],
+  ['IR'],
+  ['TH'],
+  ['FR-974', [55.5, -21.1], [14, -30]],
+  ['US-WA', [-120.5, 47.3], [-14, -26]],
+  ['US-TX', [-99, 31], [-10, -24]],
+  ['US-NY', [-75, 43], [22, -28]],
+  ['US-MI', [-85, 44], [-10, -34]],
+  ['US-CO', [-105.5, 39], [-4, -30]],
   ['AU-VIC', [144.5, -37], [-26, -22]],
   ['AU-TAS', [146.7, -42.2], [24, -14]],
 ];
-const COUNTRY_LABELS: Array<[string, string, [number, number], dx: number, dy: number]> = [
-  ['US', 'United States', [-97, 38], -48, 40],
-  ['IE', 'Ireland', [-8, 53.2], -46, 6],
-  ['GB', 'United Kingdom', [-2, 54], 76, -6],
-  ['FR', 'France', [2.5, 46.5], -32, 20],
-  ['FR-974', 'La Réunion', [55.5, -21.1], 0, 22],
-  ['AU', 'Australia', [134, -25], 0, 30],
-];
+const STANDS = [
+  ...FIRST,
+  ...places.filter((p) => !FIRST.some(([c]) => c === p.code)).map((p): Stand => [p.code]),
+].map(([code, at, stalk], rank) => ({
+  code,
+  at: at ?? centreOf(code),
+  stalk: stalk ?? ([0, -26] as [number, number]),
+  rank,
+}));
+/** Countries, the most prominent first: where names would overlap, the first one shows. */
+const COUNTRY_LABELS = [
+  ...new Set(
+    ['US', 'GB', 'FR', 'BR', 'IN', 'CN', 'AU', 'ZA'].concat(
+      STANDS.map(({ code }) => code).filter(
+        (c) => !c.includes('-') || c === 'CA-ON' || c === 'FR-974',
+      ),
+    ),
+  ),
+].map((code) => {
+  const nudge: Record<string, [number, number]> = {
+    US: [-48, 40],
+    IE: [-46, 6],
+    GB: [76, -6],
+    FR: [-32, 20],
+    AU: [0, 30],
+  };
+  const stand = STANDS.find((s) => s.code === code);
+  const [dx, dy] = nudge[code] ?? [0, 20];
+  const at = nudge[code] || !stand ? centreOf(code) : stand.at;
+  return { code, text: atlas.getRegion(code)!.name, at, dx, dy, firm: Boolean(nudge[code]) };
+});
 
 // State ----------------------------------------------------------------------------------------
 
@@ -132,6 +187,7 @@ const held = new Map<string, number>();
 function plant() {
   const r = region();
   const { month } = state;
+  if (r) globe.lit = null;
   if (r) {
     const code = focusCode(r);
     const labels: Label[] = r.parent
@@ -143,6 +199,7 @@ function plant() {
             at: centreOf(p.code),
             dx: 0,
             dy: 0,
+            always: true,
             onPick: () => go({ region: p.code, crop: null }),
           }));
     const key = `${code}:${innerWidth}x${innerHeight}`;
@@ -183,7 +240,8 @@ function plant() {
   }
 
   const small = innerWidth < 760;
-  const labels = COUNTRY_LABELS.map(([code, text, at, dx, dy]) => ({
+  const labels = COUNTRY_LABELS.map(({ code, text, at, dx, dy, firm }) => ({
+    firm,
     text: small && code === 'GB' ? 'UK' : text,
     at,
     dx: small && code === 'GB' ? 34 : dx,
@@ -197,23 +255,26 @@ function plant() {
       // A country's own record steps aside where its regions have theirs.
       if (found.some((o) => o.region.parent === p.code) && (p.code === 'US' || p.code === 'AU'))
         return [];
-      const stand = STANDS.find(([code]) => code === p.code);
+      const stand = STANDS.find(({ code }) => code === p.code)!;
       return [
         {
           key: `crop:${p.code}:${id}`,
           crop: id,
-          at: stand?.[1] ?? centreOf(p.code),
-          stalk: stand?.[2] ?? [0, -24],
-          size: small ? 38 : 50,
+          at: stand.at,
+          stalk: stand.stalk,
+          rank: stand.rank,
+          size: small ? 34 : 44,
           peak: Boolean(entry.peak?.includes(month)),
           delay: i * 0.05,
           onPick: () => go({ region: p.code, crop: id }),
         },
       ];
     });
+    globe.lit = new Set(found.map(({ region: p }) => p.code));
     return globe.grow(markers, labels);
   }
-  const markers = STANDS.flatMap(([code, at, stalk], i): Marker[] => {
+  globe.lit = null;
+  const markers = STANDS.flatMap(({ code, at, stalk, rank }, i): Marker[] => {
     if (small && (code === 'US-CO' || code === 'US-MI')) return [];
     const now = regionMonth(code, month);
     const list = now.peak.length ? now.peak : now.available;
@@ -226,6 +287,7 @@ function plant() {
         crop: item.produce.id,
         at,
         stalk,
+        rank,
         size: small ? 40 : 54,
         peak: item.level === 'peak',
         delay: 0.18,
@@ -334,17 +396,20 @@ function regionPanel(r: Region) {
   const kids = places.filter((p) => p.parent === r.code);
   const tropical = Math.abs(centreOf(focusCode(r))[1]) < 24;
   const own = hasOwnData(r.code);
+  const known = atlas.data.seasons[r.code]?.length ?? 0;
   return `${back(parent ? parent.name : 'The whole world', parent ? `data-region="${parent.code}"` : 'data-home')}
     <h2 tabindex="-1">${esc(r.name)}</h2>
-    <p class="lead"><b>${plural(total, 'crop')}</b> in season in ${monthName(state.month)}${tropical ? '' : `, ${seasonName(state.month, r.hemisphere)} here`}.</p>
+    ${!own && !parent ? '' : `<p class="lead"><b>${plural(total, 'crop')}</b> in season in ${monthName(state.month)}${tropical ? '' : `, ${seasonName(state.month, r.hemisphere)} here`}.</p>`}
     ${!own && parent ? `<p class="note">${esc(r.name)} has no calendar of its own yet, so this is ${esc(parent.name)} as a whole.</p>` : ''}
     ${now.arriving.length ? `<p><b>Starting next month:</b> ${esc(names(now.arriving))}.</p>` : ''}
     ${now.leaving.length ? `<p><b>Last month for:</b> ${esc(names(now.leaving))}.</p>` : ''}
     ${group('At its best', now.peak, r, 'best')}
     ${group(now.peak.length ? 'Also in season' : 'In season', now.available, r)}
-    ${total ? '' : '<p class="note">Nothing in our sources is harvested here this month.</p>'}
+    ${!own && !parent ? `<p class="note">${esc(r.name)} has no calendar as a whole yet, only the places below.</p>` : ''}
+    ${own && known < 12 ? `<p class="note">Our sources cover only ${plural(known, 'crop')} here so far, so plenty more will be growing.</p>` : ''}
+    ${total || (!own && !parent) ? '' : '<p class="note">Nothing in our sources is harvested here this month.</p>'}
     ${group('From storage', now.storage, r, 'stored')}
-    ${marksPeak(r.code) ? '' : '<p class="note">The sources here say when crops are in season, but not which months are best.</p>'}
+    ${marksPeak(r.code) || (!own && !parent) ? '' : '<p class="note">The sources here say when crops are in season, but not which months are best.</p>'}
     ${kids.length ? `<h3>Look closer</h3><p class="chips">${kids.map((k) => `<button type="button" data-region="${k.code}">${esc(k.name)}</button>`).join('')}</p>` : ''}
     ${own ? pageLink(regionPath(r), `The full calendar for ${r.name}`) : ''}`;
 }
@@ -374,7 +439,7 @@ function cropPanel(id: string) {
     <ul class="rows">${list
       .map(({ region: p, entry }) => {
         const level = levelIn(entry, state.month);
-        return `<li><button type="button" data-region="${p.code}" data-with="${id}"><span class="${level && level !== 'storage' ? 'yes' : ''}">${esc(p.name)}</span>${strip(entry)}<em class="sr">${level ? LEVEL_TEXT[level] : 'Out of season'}</em></button></li>`;
+        return `<li><button type="button" data-region="${p.code}" data-with="${id}"><span class="${level && level !== 'storage' ? 'yes' : ''}">${esc(placeName(p))}</span>${strip(entry)}<em class="sr">${level ? LEVEL_TEXT[level] : 'Out of season'}</em></button></li>`;
       })
       .join('')}</ul>
     ${pageLink(cropPath(id), 'Sources and notes for every place')}`;
@@ -385,16 +450,20 @@ function worldPanel() {
   const top = Math.max(...places.map((p) => countIn(p.code, month)));
   return `<h1 tabindex="-1">Harvest Atlas</h1>
     <p class="lead">What the land is giving in <b>${monthName(month)}</b>. It is ${seasonName(month, 'north')} in the north and ${seasonName(month, 'south')} in the south.</p>
-    <form id="find"><label for="q">Follow a crop around the world</label><div><input id="q" list="crops" placeholder="Try eggplant or figues" autocomplete="off" /><button type="submit">Follow</button></div><p id="miss" role="status"></p></form>
+    <form id="find"><label for="q">Find a crop or a place</label><div><input id="q" list="crops" placeholder="Try mangoes or Japan" autocomplete="off" /><button type="submit">Go</button></div><p id="miss" role="status"></p></form>
     <h3>Crops in season, by place</h3>
-    <ul class="places">${places
-      .map((p) => {
-        const n = countIn(p.code, month);
-        return `<li class="${p.parent ? 'sub' : ''}"><button type="button" data-region="${p.code}"><span>${esc(p.name)}</span><i style="--w:${n / top}"></i><b>${n}</b></button></li>`;
-      })
-      .join('')}</ul>
+    ${CONTINENTS.map(
+      (c) =>
+        `<h4>${c}</h4><ul class="places">${places
+          .filter((p) => continentOf(p) === c)
+          .map((p) => {
+            const n = countIn(p.code, month);
+            return `<li class="${p.parent && hasOwnData(p.parent) ? 'sub' : ''}"><button type="button" data-region="${p.code}"><span>${esc(placeName(p))}</span><i style="--w:${n / top}"></i><b>${n}</b></button></li>`;
+          })
+          .join('')}</ul>`,
+    ).join('')}
     ${pageLink('in-season/', 'Read every calendar as a page')}
-    <p class="note">Paler land has no calendar yet. Seasons cover local growing only, never imports, and shift with the weather and the farm. Open data from <a href="https://github.com/0xlloyd/harvest-atlas" target="_blank" rel="noopener">Harvest Atlas</a>, CC BY 4.0.</p>`;
+    <p class="note">Paler land has no calendar yet, and some places have only a few crops so far: a low count can mean few sources, not a bare field. Seasons cover local growing only, never imports, and shift with the weather and the farm. Open data from <a href="https://github.com/0xlloyd/harvest-atlas" target="_blank" rel="noopener">Harvest Atlas</a>, CC BY 4.0.</p>`;
 }
 
 let shown = '';
@@ -451,12 +520,14 @@ panel.addEventListener('click', (e) => {
 panel.addEventListener('submit', (e) => {
   e.preventDefault();
   const q = $<HTMLInputElement>('q').value;
+  const place = findPlace(q);
   const crop = atlas.findProduce(q)[0];
-  if (crop) go({ region: null, crop: crop.id });
+  if (place) go({ region: place.code, crop: null });
+  else if (crop) go({ region: null, crop: crop.id });
   else
     $('miss').textContent = q.trim()
-      ? `No crop called “${q.trim()}” in the atlas yet.`
-      : 'Type the name of a crop.';
+      ? `No crop or place called “${q.trim()}” in the atlas yet.`
+      : 'Type the name of a crop or a place.';
 });
 months.addEventListener('click', (e) => {
   const m = Number((e.target as Element).closest('button')?.dataset.month);
@@ -496,6 +567,7 @@ const follow = () => {
 };
 calm.addEventListener('change', follow);
 
+globe.known = hasOwnData;
 globe.onRegion = (code) => go({ region: code, crop: null });
 globe.onHover = (code, x, y) => {
   tip.hidden = !code || code === state.region;
@@ -528,7 +600,10 @@ const fit = () => {
 };
 
 $('crops').innerHTML = [
-  ...new Set(atlas.produce().flatMap((p) => [atlas.nameOf(p.id), atlas.nameOf(p.id, 'en-US')])),
+  ...new Set([
+    ...atlas.produce().flatMap((p) => [atlas.nameOf(p.id), atlas.nameOf(p.id, 'en-US')]),
+    ...places.map(placeName),
+  ]),
 ]
   .sort()
   .map((n) => `<option value="${esc(n ?? '')}"></option>`)

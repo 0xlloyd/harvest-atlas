@@ -1,0 +1,185 @@
+{
+  "region": "NZ",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "apricot",
+      "available": [12, 1, 2],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "avocado",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackberry",
+      "available": [12, 1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackcurrant",
+      "available": [12, 1],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blueberry",
+      "available": [12, 1, 2],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cherry",
+      "available": [12, 1],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "feijoa",
+      "available": [4, 5, 6],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "gooseberry",
+      "available": [12],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [5, 6, 7, 8, 9, 10, 11, 12, 1],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kiwi",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lemon",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lime",
+      "available": [3, 4, 5],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mandarin",
+      "available": [5, 6, 7, 8, 10, 11, 12, 1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "melon",
+      "available": [1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "nashi",
+      "available": [3, 4],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "nectarine",
+      "available": [1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "orange",
+      "available": [8, 9, 10, 11, 12, 1, 2],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "passionfruit",
+      "available": [3, 4, 5],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "peach",
+      "available": [1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "persimmon",
+      "available": [5, 6],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "plum",
+      "available": [1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [12, 1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "redcurrant",
+      "available": [1],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [1, 2, 3, 4],
+      "sources": ["nz-pickyourown"],
+      "confidence": "low"
+    },
+    {
+      "produce": "tamarillo",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "watermelon",
+      "available": [1, 2, 3],
+      "sources": ["nz-fruitlore"],
+      "confidence": "medium"
+    }
+  ]
+}

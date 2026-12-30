@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cz-ec-calendar",
+    "title": "Fruit and vegetables: calendar",
+    "publisher": "European Commission, Agriculture and Rural Development",
+    "url": "https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en",
+    "kind": "government",
+    "licence": "CC-BY-4.0",
+    "accessed": "2026-12-30",
+    "note": "Lists crops by season for three climate zones; Czechia is in the temperate zone."
+  },
+  {
+    "id": "cz-peak-season-eufic",
+    "title": "Peak Season Database: months by country",
+    "publisher": "Nunzio Langiulli, from the EUFIC map of seasonal fruit and vegetables in Europe",
+    "url": "https://github.com/NunzioLangiulli/peak-season-database",
+    "kind": "other",
+    "licence": "CC-BY-4.0",
+    "accessed": "2026-12-30",
+    "note": "The country months in this database come from a map by EUFIC, which reserves its rights. The atlas uses them only to confirm another source."
+  }
+]

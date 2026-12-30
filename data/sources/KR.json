@@ -1,0 +1,21 @@
+[
+  {
+    "id": "kr-zuzu-fruits",
+    "title": "Korea seasonal fruits guide",
+    "publisher": "Zuzu Travel",
+    "url": "https://zuzu-travel.pages.dev/food/korea-seasonal-fruits-guide/",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": "kr-creatrip-fruits",
+    "title": "Seasonal fruits in Korea",
+    "publisher": "Creatrip",
+    "url": "https://creatrip.com/en/blog/4429",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30",
+    "note": "Goes by season."
+  }
+]

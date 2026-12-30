@@ -1,0 +1,329 @@
+{
+  "region": "ES",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "apricot",
+      "available": [4, 5, 6, 7, 8, 9],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "artichoke",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "asparagus",
+      "available": [3, 4, 5, 6, 9],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "aubergine",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east."
+    },
+    {
+      "produce": "avocado",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "beetroot",
+      "available": [7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broad-bean",
+      "available": [11, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broccoli",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cabbage",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [11, 12, 1, 2, 3, 4],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chard",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cherry",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east. Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cucumber",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east. Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "fig",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "garlic",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east."
+    },
+    {
+      "produce": "kiwi",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "leek",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "lemon",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lettuce",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "loquat",
+      "available": [3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mandarin",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mango",
+      "available": [7, 8, 9, 10, 11],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "melon",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "nectarine",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "onion",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "orange",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [1, 2, 3, 4, 5, 6, 7],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "peach",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pepper",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east. Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "persimmon",
+      "available": [9, 10, 11, 12, 1],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "plum",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pumpkin",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "quince",
+      "available": [7, 8, 9, 10],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "raspberry",
+      "available": [10, 11, 12, 1, 2, 3, 4],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east."
+    },
+    {
+      "produce": "red-cabbage",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spinach",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [1, 2, 3, 4, 5],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east."
+    },
+    {
+      "produce": "tomato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Includes crops grown under plastic in the south-east. Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "turnip",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "watermelon",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["es-enterat-mapa-temporada"],
+      "confidence": "medium"
+    }
+  ]
+}

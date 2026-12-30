@@ -1,0 +1,299 @@
+{
+  "region": "TR",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "apricot",
+      "available": [6, 7],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "artichoke",
+      "available": [4, 5],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "asparagus",
+      "available": [4, 5],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "aubergine",
+      "available": [6, 7, 8, 9],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "beetroot",
+      "available": [1, 2, 3],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blackberry",
+      "available": [7, 8],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "broad-bean",
+      "available": [4, 5],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "broccoli",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [12, 1, 2],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cabbage",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "carrot",
+      "available": [10, 11, 12, 1, 2, 3, 4],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cauliflower",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "chard",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cucumber",
+      "available": [7, 8],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "fig",
+      "available": [7, 8, 9, 10],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "garlic",
+      "available": [5],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "kiwi",
+      "available": [11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "leek",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lettuce",
+      "available": [4, 5],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "melon",
+      "available": [7, 8, 9],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "okra",
+      "available": [8, 9],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [4, 5, 6],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8, 9],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pepper",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "persimmon",
+      "available": [10, 11],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "plum",
+      "available": [4, 5, 8],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11, 12, 1, 2],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "potato",
+      "available": [6, 7],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pumpkin",
+      "available": [11, 12, 1],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "quince",
+      "available": [10, 11, 12, 1],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "rocket",
+      "available": [3, 4, 5],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "spinach",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "spring-onion",
+      "available": [3, 5, 6, 8],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [5, 6],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [7, 8, 9],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "tomato",
+      "available": [6, 7, 8, 9],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    },
+    {
+      "produce": "turnip",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["tr-yemek-takvim", "tr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "watermelon",
+      "available": [7, 8, 9],
+      "sources": ["tr-yemek-takvim"],
+      "confidence": "low"
+    }
+  ]
+}

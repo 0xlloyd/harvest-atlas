@@ -1,0 +1,337 @@
+{
+  "region": "ZA",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "apricot",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "artichoke",
+      "available": [11, 12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "aubergine",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "avocado",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "banana",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "beetroot",
+      "available": [12, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "blackberry",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "blueberry",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "broccoli",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "butternut-squash",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "carrot",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cherry",
+      "available": [12, 1, 2],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "courgette",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "date",
+      "available": [6, 7, 8],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "fig",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "grape",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "green-bean",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [6, 7, 8],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "kale",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "kiwi",
+      "available": [6, 7, 8],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "leek",
+      "available": [3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lemon",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "lime",
+      "available": [6, 7, 8],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lychee",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "onion",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "orange",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "parsnip",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "passionfruit",
+      "available": [6, 7, 8, 12, 1, 2],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "pear",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "pepper",
+      "available": [3, 4, 5],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "persimmon",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pineapple",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "plum",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [6, 7, 8],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "quince",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "radish",
+      "available": [12, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "rhubarb",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "spinach",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [12, 1, 2],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "tomato",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    },
+    {
+      "produce": "turnip",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "medium",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "watercress",
+      "available": [6, 7, 8],
+      "sources": ["za-ecr-seasonal", "za-dineplan-seasonal"],
+      "confidence": "low",
+      "note": "Months both guides list."
+    },
+    {
+      "produce": "watermelon",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["za-dineplan-seasonal"],
+      "confidence": "low"
+    }
+  ]
+}

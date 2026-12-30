@@ -1,0 +1,68 @@
+{
+  "region": "FI",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "beetroot",
+      "available": [9, 10, 11],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7, 8],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "gooseberry",
+      "available": [6, 7, 8],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7, 8],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10, 11],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [9, 10, 11],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    },
+    {
+      "produce": "radish",
+      "available": [3, 4, 5],
+      "sources": ["fi-ec-calendar", "fi-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The Commission lists this by season for the whole oceanic zone; these are the months the country record also has."
+    }
+  ]
+}

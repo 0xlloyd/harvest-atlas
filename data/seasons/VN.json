@@ -1,0 +1,35 @@
+{
+  "region": "VN",
+  "entries": [
+    {
+      "produce": "durian",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["vn-fruitlore"],
+      "confidence": "low"
+    },
+    {
+      "produce": "longan",
+      "available": [7, 8],
+      "sources": ["vn-fruitlore"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lychee",
+      "available": [6, 7],
+      "sources": ["vn-fruitlore"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [10, 11, 12, 3, 4, 5],
+      "sources": ["vn-fruitlore"],
+      "confidence": "low"
+    },
+    {
+      "produce": "star-apple",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["vn-fruitlore"],
+      "confidence": "low"
+    }
+  ]
+}

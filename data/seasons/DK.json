@@ -1,0 +1,305 @@
+{
+  "region": "DK",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [8, 9, 10, 11, 12, 1, 2],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "asparagus",
+      "available": [5, 6],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "beetroot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "blackberry",
+      "available": [8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackcurrant",
+      "available": [7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blueberry",
+      "available": [7, 8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broad-bean",
+      "available": [6, 7, 8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broccoli",
+      "available": [6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cabbage",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celeriac",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chard",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cherry",
+      "available": [7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chinese-cabbage",
+      "available": [6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "fennel",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "garlic",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "gooseberry",
+      "available": [6, 7],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [7, 8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kale",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kohlrabi",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "leek",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lettuce",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "melon",
+      "available": [7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "onion",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "parsnip",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pepper",
+      "available": [8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [8, 9, 10, 11, 12, 1],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [7, 8, 9],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "red-cabbage",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "redcurrant",
+      "available": [7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rhubarb",
+      "available": [5, 6],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rocket",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spinach",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spring-onion",
+      "available": [5, 6, 7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [5, 6, 7, 8],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8, 9, 10],
+      "sources": ["dk-taenk-saeson"],
+      "confidence": "medium"
+    }
+  ]
+}

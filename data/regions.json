@@ -567,5 +567,384 @@
     "parent": "AU",
     "hemisphere": "south",
     "locale": "en-AU"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "hemisphere": "south",
+    "locale": "en-GB"
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "hemisphere": "south",
+    "locale": "en-GB"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "hemisphere": "north",
+    "locale": "en-US"
+  },
+  {
+    "code": "CA-ON",
+    "name": "Ontario",
+    "parent": "CA",
+    "hemisphere": "north",
+    "locale": "en-US"
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "hemisphere": "south",
+    "locale": "en-GB"
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "hemisphere": "south",
+    "locale": "en-GB"
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "hemisphere": "south",
+    "locale": "en-GB"
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "hemisphere": "south",
+    "locale": "en-AU"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "hemisphere": "south",
+    "locale": "en-GB"
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "hemisphere": "north",
+    "locale": "en-US"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "TR",
+    "name": "Türkiye",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "hemisphere": "north",
+    "locale": "en-GB"
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "hemisphere": "south",
+    "locale": "en-GB"
   }
 ]

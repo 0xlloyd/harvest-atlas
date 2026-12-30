@@ -23,11 +23,31 @@ export type Marker = {
   peak: boolean;
   /** Which way the plant leans, in pixels, when it stands on a stalk. */
   stalk?: [number, number];
+  /** Where plants would overlap, the one with the lower rank stands and the other waits. */
+  rank?: number;
   delay?: number;
   onPick: () => void;
 };
-export type Label = { text: string; at: LonLat; dx: number; dy: number; onPick: () => void };
-type Sprite = Marker & { s: number; v: number; wait: number; gone: boolean; seed: number };
+export type Label = {
+  text: string;
+  at: LonLat;
+  dx: number;
+  dy: number;
+  /** Labels are listed most important first. One that must always show is never hidden by others. */
+  always?: boolean;
+  /** Placed by hand to sit beside the plants, so it need not keep clear of them. */
+  firm?: boolean;
+  onPick: () => void;
+};
+type Sprite = Marker & {
+  s: number;
+  v: number;
+  wait: number;
+  gone: boolean;
+  seed: number;
+  /** 1 when there is room for it, 0 when another plant stands in the way. */
+  room: number;
+};
 
 const INK = '#2b1233';
 const SKY = [
@@ -77,10 +97,15 @@ const CENTRES: Record<string, LonLat> = {
   AU: [134, -27.5],
   GB: [-3.4, 54.8],
   FR: [2.9, 46.3],
+  RU: [60, 60],
+  CA: [-95, 60],
 };
 const belongs = (id: string, code: string) =>
   id === code || (id.startsWith(code + '-') && !FAR_OFF.has(id));
-const ATLAS_COUNTRIES = new Set(['GB', 'IE', 'FR', 'US', 'AU']);
+const countryOf = (id: string) => id.split('-')[0]!;
+/** Countries the detailed map draws, whether or not they have a calendar. */
+const DETAILED = new Set(geo.near.map((f) => countryOf(f.id)));
+const ON_FAR_MAP = new Set(geo.far.map((f) => f.id));
 
 /** The parts of a region that matter when framing it: not its far islands. */
 function mainland(code: string): MultiPolygon {
@@ -95,6 +120,19 @@ export function centreOf(code: string): LonLat {
   let c = centres.get(code) ?? CENTRES[code];
   if (!c) c = geoCentroid(mainland(code)) as LonLat;
   centres.set(code, c);
+  return c;
+}
+/** A circle around each shape, so ones that are out of sight can be skipped. */
+const circles = new Map<object, { at: LonLat; r: number }>();
+function circleOf(f: Shape) {
+  let c = circles.get(f);
+  if (!c) {
+    const at = geoCentroid(f.g) as LonLat;
+    let r = 0;
+    for (const [ring] of f.g.coordinates)
+      for (const p of ring!) r = Math.max(r, geoDistance(at, p as LonLat));
+    circles.set(f, (c = { at, r }));
+  }
   return c;
 }
 const latitude = new Map<object, number>();
@@ -140,6 +178,10 @@ export class Globe {
   motion = true;
   /** Skip every transition. */
   instant = false;
+  /** Whether a place has a calendar, so it can be coloured in and picked. */
+  known: (code: string) => boolean = () => false;
+  /** With a crop to follow: the places where it is growing now. */
+  lit: Set<string> | null = null;
   onRegion: (code: string) => void = () => {};
   onHover: (code: string | null, x: number, y: number) => void = () => {};
 
@@ -157,9 +199,12 @@ export class Globe {
   private weather: SeasonName | null = null;
   private sprites: Sprite[] = [];
   private labels: Label[] = [];
+  private shownLabels = new Map<string, number>();
   private hits: Array<{ x: number; y: number; w: number; h: number; pick: () => void }> = [];
   private hovered: string | null = null;
   private frame = 0;
+  /** Something is still fading in or out to make room. */
+  private settling = false;
   private last = 0;
   private clock = 0;
   private rest = 0;
@@ -323,6 +368,7 @@ export class Globe {
         wait: this.instant ? 0 : (m.delay ?? 0),
         gone: false,
         seed,
+        room: 0,
       });
       sticker(m.crop, () => this.wake());
     }
@@ -359,11 +405,20 @@ export class Globe {
     if (Math.hypot(x - cx, y - cy) > this.cam.r) return null;
     const at = this.projection().invert!([x, y]);
     if (!at) return null;
-    const hit = geo.near.find((f) => Math.abs(latOf(f) - at[1]) < 25 && geoContains(f.g, at));
+    // The last match is the most specific: a province lies on top of its country.
+    const hit = geo.near.findLast((f) => {
+      const c = circleOf(f);
+      return geoDistance(c.at, at) <= c.r && geoContains(f.g, at);
+    });
     if (!hit) return null;
-    const country = hit.id.split('-')[0]!;
+    const country = countryOf(hit.id);
     // From afar, or from another country, pick the country first.
-    return FAR_OFF.has(hit.id) || this.focus?.split('-')[0] === country ? hit.id : country;
+    const inside = FAR_OFF.has(hit.id) || (this.focus && countryOf(this.focus) === country);
+    return inside || !this.known(country)
+      ? this.known(country) || this.known(hit.id)
+        ? hit.id
+        : null
+      : country;
   }
 
   private hover(code: string | null, x: number, y: number) {
@@ -415,8 +470,10 @@ export class Globe {
     this.last = now;
     this.frame = 0;
     const moving = this.advance(dt);
+    this.settling = false;
     this.draw();
-    if (moving || this.motion) this.frame = requestAnimationFrame((t) => this.tick(t));
+    if (moving || this.settling || this.motion)
+      this.frame = requestAnimationFrame((t) => this.tick(t));
   }
 
   /** Moves everything on by `dt` seconds. True while something is still on its way. */
@@ -557,17 +614,28 @@ export class Globe {
         geoPath(projection, p as unknown as CanvasRenderingContext2D)(f.g);
         return { f, p, known };
       };
-      const skip = new Set(detailed ? [...ATLAS_COUNTRIES, ...geo.around.map((f) => f.id)] : []);
-      this.paths = {
-        key,
-        list: [
-          ...geo.far.filter((f) => !skip.has(f.id)).map((f) => add(f, ATLAS_COUNTRIES.has(f.id))),
-          ...(detailed ? geo.around.map((f) => add(f, false)) : []),
-          ...(detailed ? geo.near : geo.near.filter((f) => f.id === 'FR-974')).map((f) =>
-            add(f, true),
-          ),
-        ],
+      const has = (f: Shape) => this.known(f.id) || this.known(countryOf(f.id));
+      // How far round the globe the screen reaches, as an angle from the middle of the view.
+      const reach = Math.hypot(this.w, this.h);
+      const angle = reach >= cam.r ? Math.PI / 2 : Math.asin(reach / cam.r);
+      const seen = (f: Shape) => {
+        const c = circleOf(f);
+        return geoDistance(c.at, [cam.lon, cam.lat]) - c.r < angle;
       };
+      const skip = new Set([...DETAILED, ...geo.around.map((f) => f.id)]);
+      const shapes = detailed
+        ? [...geo.far.filter((f) => !skip.has(f.id)), ...geo.around, ...geo.near]
+        : [
+            ...geo.far,
+            // Places too small for the coarse map, or known where their country is not.
+            ...geo.near.filter(
+              (f) =>
+                f.id === 'FR-974' ||
+                (this.known(f.id) &&
+                  (!ON_FAR_MAP.has(countryOf(f.id)) || !this.known(countryOf(f.id)))),
+            ),
+          ];
+      this.paths = { key, list: shapes.filter(seen).map((f) => add(f, has(f))) };
     }
     ctx.lineJoin = 'round';
     for (const { f, p, known } of this.paths.list) {
@@ -578,6 +646,7 @@ export class Globe {
           ? '#f3f7fb'
           : mix(TROPIC, season, smooth(18, 46, Math.abs(lat)));
       const inFocus = this.focus ? belongs(f.id, this.focus) || f.id === this.focus : known;
+      if (this.lit && !this.focus && known && !this.litUp(f.id)) c = mix(c, '#2f8f97', 0.42);
       if (!inFocus && f.id !== 'AQ' && f.id !== 'GL') c = mix(c, '#2f8f97', known ? 0.3 : 0.5);
       if (known && this.hovered && (belongs(f.id, this.hovered) || f.id === this.hovered))
         c = mix(c, '#ffffff', 0.35);
@@ -615,6 +684,17 @@ export class Globe {
     }
   }
 
+  private litUp(id: string) {
+    const { lit } = this;
+    if (!lit) return true;
+    if (lit.has(id)) return true;
+    const country = countryOf(id);
+    if (id !== country) return lit.has(country);
+    return [...lit].some(
+      (code) => countryOf(code) === country && !FAR_OFF.has(code) && this.known(country),
+    );
+  }
+
   private sky(alpha: number) {
     const { ctx, cam } = this;
     const projection = this.projection();
@@ -647,6 +727,25 @@ export class Globe {
     ctx.globalAlpha = 1;
   }
 
+  /** Where plants on stalks crowd together, lets the most important stand and the rest wait. */
+  private makeRoom(placed: Array<{ s: Sprite; xy: [number, number] | null; away: number }>) {
+    const standing: Array<[number, number, number]> = [];
+    for (const { s, xy, away } of [...placed].sort((a, b) => (a.s.rank ?? 0) - (b.s.rank ?? 0))) {
+      let to = 1;
+      if (s.stalk && !s.gone) {
+        const [x, y] = [xy![0] + s.stalk[0], xy![1] + s.stalk[1]];
+        const free = standing.every(
+          ([a, b, size]) => Math.hypot(a - x, b - y) > (size + s.size) * 0.46,
+        );
+        to = away < 1.3 && free ? 1 : 0;
+        if (to) standing.push([x, y, s.size]);
+      }
+      s.room = this.instant ? to : s.room + (to - s.room) * 0.16;
+      if (Math.abs(to - s.room) > 0.01) this.settling = true;
+      else s.room = to;
+    }
+  }
+
   private crops() {
     const { ctx, cam } = this;
     const projection = this.projection();
@@ -655,8 +754,9 @@ export class Globe {
       .map((s) => ({ s, xy: projection(s.at), away: geoDistance(s.at, [cam.lon, cam.lat]) }))
       .filter((p) => p.xy)
       .sort((a, b) => a.xy![1] - b.xy![1]);
+    this.makeRoom(placed);
     for (const { s, xy, away } of placed) {
-      const k = s.s * (1 - smooth(1.05, 1.35, away));
+      const k = s.s * s.room * (1 - smooth(1.05, 1.35, away));
       if (k < 0.02) continue;
       const [x0, y0] = xy!;
       const sway = this.motion ? Math.sin(this.clock * 1.7 + s.seed) : 0;
@@ -714,12 +814,39 @@ export class Globe {
     ctx.font = '700 14px "Figtree Variable", Figtree, system-ui, sans-serif';
     ctx.textBaseline = 'middle';
     ctx.textAlign = 'center';
+    // Names keep clear of each other and of the plants.
+    const plants = this.hits.filter((h) => h.w > 14);
+    const taken: Array<[number, number, number]> = [];
     for (const l of this.labels) {
       const xy = projection(l.at);
-      const seen = 1 - smooth(1, 1.25, geoDistance(l.at, [cam.lon, cam.lat]));
-      if (!xy || seen < 0.05) continue;
+      const near = 1 - smooth(1, 1.25, geoDistance(l.at, [cam.lon, cam.lat]));
+      const before = this.shownLabels.get(l.text) ?? (l.always ? 1 : 0);
+      if (!xy || near < 0.05) {
+        this.shownLabels.set(l.text, 0);
+        continue;
+      }
       const tw = ctx.measureText(l.text).width + 18;
-      const [x, y] = [xy[0] + l.dx, xy[1] + l.dy];
+      const x = Math.min(Math.max(xy[0] + l.dx, tw / 2 + 4), this.w - tw / 2 - 4);
+      const y = xy[1] + l.dy;
+      const free =
+        l.always ||
+        (taken.every(([a, b, w]) => Math.abs(a - x) > (w + tw) / 2 + 4 || Math.abs(b - y) > 30) &&
+          (l.firm ||
+            plants.every(
+              (h) =>
+                h.x + h.w * 0.85 < x - tw / 2 ||
+                h.x + h.w * 0.15 > x + tw / 2 ||
+                h.y + h.h * 0.9 < y - 13 ||
+                h.y + h.h * 0.1 > y + 13,
+            )));
+      if (free) taken.push([x, y, tw]);
+      const to = free ? 1 : 0;
+      let shown = this.instant ? to : before + (to - before) * 0.16;
+      if (Math.abs(to - shown) > 0.01) this.settling = true;
+      else shown = to;
+      this.shownLabels.set(l.text, shown);
+      const seen = near * shown;
+      if (seen < 0.05) continue;
       ctx.globalAlpha = seen;
       ctx.fillStyle = INK;
       ctx.beginPath();

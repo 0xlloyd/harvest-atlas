@@ -1,0 +1,229 @@
+{
+  "region": "PL",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "aubergine",
+      "available": [7, 8, 9],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "beetroot",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "blueberry",
+      "available": [8, 9],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "broad-bean",
+      "available": [6, 7],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "broccoli",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [9, 10, 11, 12, 1],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "cabbage",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "carrot",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "celeriac",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7, 8],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "courgette",
+      "available": [7, 8, 9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "fennel",
+      "available": [7, 8, 9, 10, 11],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "gooseberry",
+      "available": [6, 7, 8],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "grape",
+      "available": [9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "green-bean",
+      "available": [7, 8, 9],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "kale",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "kohlrabi",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "leek",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "peach",
+      "available": [7, 8, 9],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store. Listed for every month, so stored or protected crops are probably included."
+    },
+    {
+      "produce": "quince",
+      "available": [9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "radish",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "raspberry",
+      "available": [7, 8, 9],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "redcurrant",
+      "available": [6, 7, 8],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "spinach",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "strawberry",
+      "available": [5, 6, 7, 8],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [7, 8, 9, 10],
+      "sources": ["pl-krzyzowa-kalendarz", "pl-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Polish calendar and the country record. Winter months are mostly from store."
+    }
+  ]
+}

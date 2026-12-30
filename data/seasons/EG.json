@@ -1,0 +1,96 @@
+{
+  "region": "EG",
+  "entries": [
+    {
+      "produce": "date",
+      "available": [7, 8, 9, 10],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "garlic",
+      "available": [1, 2, 3, 4],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lemon",
+      "available": [11, 12, 1, 2],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lychee",
+      "available": [6, 7],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [12, 1, 2, 3, 4],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [7, 8, 9, 10, 11],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "onion",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11, 12],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "potato",
+      "available": [9, 10, 11, 12, 2, 3, 4, 5, 6],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [12, 1, 2],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low"
+    },
+    {
+      "produce": "tomato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["eg-nilexportia-calendar"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    }
+  ]
+}

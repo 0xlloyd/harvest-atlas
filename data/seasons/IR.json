@@ -1,0 +1,138 @@
+{
+  "region": "IR",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [8, 9, 10, 11],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "apricot",
+      "available": [5, 6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "date",
+      "available": [8, 9, 10, 11],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "fig",
+      "available": [6, 7, 8, 9],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "grape",
+      "available": [6, 7, 8, 9],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "kiwi",
+      "available": [9, 10, 11],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "mandarin",
+      "available": [9, 10, 11, 12, 1, 2],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "melon",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "nectarine",
+      "available": [6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "orange",
+      "available": [9, 10, 11, 12, 1, 2],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "pear",
+      "available": [6, 7, 8, 9],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "persimmon",
+      "available": [9, 10, 11],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "plum",
+      "available": [6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "quince",
+      "available": [9, 10, 11],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "strawberry",
+      "available": [3, 4, 5],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    },
+    {
+      "produce": "watermelon",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["ir-iranfruits-seasons"],
+      "confidence": "low",
+      "note": "The source gives the season, not the months."
+    }
+  ]
+}

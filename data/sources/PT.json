@@ -1,0 +1,21 @@
+[
+  {
+    "id": "pt-ekonomista-epoca",
+    "title": "Frutas e legumes da época",
+    "publisher": "E-Konomista",
+    "url": "https://www.e-konomista.pt/frutas-legumes-da-epoca/",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": "pt-peak-season-eufic",
+    "title": "Peak Season Database: months by country",
+    "publisher": "Nunzio Langiulli, from the EUFIC map of seasonal fruit and vegetables in Europe",
+    "url": "https://github.com/NunzioLangiulli/peak-season-database",
+    "kind": "other",
+    "licence": "CC-BY-4.0",
+    "accessed": "2026-12-30",
+    "note": "The country months in this database come from a map by EUFIC, which reserves its rights. The atlas uses them only to confirm another source."
+  }
+]

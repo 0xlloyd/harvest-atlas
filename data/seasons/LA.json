@@ -1,0 +1,59 @@
+{
+  "region": "LA",
+  "entries": [
+    {
+      "produce": "longan",
+      "available": [4, 5, 6, 7],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lychee",
+      "available": [4, 5, 6, 7],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [11, 12, 1, 2],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [5, 6, 7],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mangosteen",
+      "available": [4, 5, 6, 7],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pineapple",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomelo",
+      "available": [11, 12, 1, 2],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "rambutan",
+      "available": [4, 5, 6, 7],
+      "sources": ["la-travelfish-fruit"],
+      "confidence": "low"
+    }
+  ]
+}

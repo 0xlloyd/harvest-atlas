@@ -1,0 +1,82 @@
+{
+  "region": "SA",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "date",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "fig",
+      "available": [2, 3, 4, 5, 6, 7, 8],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "grape",
+      "available": [6, 7, 8, 9],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "guava",
+      "available": [4, 5, 6, 7, 8, 9],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "mango",
+      "available": [4, 5, 6, 7],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "melon",
+      "available": [11, 12, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "papaya",
+      "available": [5, 6, 7, 8],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "pomegranate",
+      "available": [7, 8, 9, 10, 11, 12],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    },
+    {
+      "produce": "watermelon",
+      "available": [11, 12, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sources": ["sa-mewa-harvest"],
+      "confidence": "low",
+      "note": "Covers every growing area together; the published table is hard to read, so check before relying on it."
+    }
+  ]
+}

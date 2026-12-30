@@ -1,0 +1,54 @@
+{
+  "region": "MY",
+  "entries": [
+    {
+      "produce": "durian",
+      "available": [4, 5, 6, 7, 8, 9],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    },
+    {
+      "produce": "jackfruit",
+      "available": [10, 11],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    },
+    {
+      "produce": "mangosteen",
+      "available": [6, 7, 8],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    },
+    {
+      "produce": "rambutan",
+      "available": [6, 7, 8],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    },
+    {
+      "produce": "sapodilla",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    },
+    {
+      "produce": "starfruit",
+      "available": [4, 5, 6, 10, 11, 12],
+      "sources": ["my-fruitlore"],
+      "confidence": "medium",
+      "note": "Recorded for Penang."
+    }
+  ]
+}

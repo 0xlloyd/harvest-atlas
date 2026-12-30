@@ -1,0 +1,333 @@
+{
+  "region": "IT",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [8, 9, 10],
+      "storage": [11, 12, 1, 2, 3, 4],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "apricot",
+      "available": [5, 6, 7, 8],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "artichoke",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "asparagus",
+      "available": [3, 4, 5, 6],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "aubergine",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackberry",
+      "available": [7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blueberry",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broad-bean",
+      "available": [4, 5, 6, 7],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broccoli",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cabbage",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cauliflower",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chard",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "clementine",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cucumber",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "fennel",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "fig",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "garlic",
+      "available": [4, 5, 6, 7, 8],
+      "storage": [9, 10, 11, 12, 1],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "gooseberry",
+      "available": [7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [7, 8, 9, 10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [4, 5, 6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium",
+      "note": "The ministry’s calendar also lists months outside this range."
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kale",
+      "available": [10, 11, 12, 1, 2, 3, 4],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kiwi",
+      "available": [10, 11, 12, 1, 2],
+      "storage": [3, 4],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "leek",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lemon",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lettuce",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "loquat",
+      "available": [4, 5, 6],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mandarin",
+      "available": [10, 11, 12, 1, 2],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "melon",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "orange",
+      "available": [10, 11, 12, 1, 2, 3, 4],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [8, 9, 10, 11, 12],
+      "storage": [1, 2, 3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium",
+      "note": "The ministry’s calendar also lists months outside this range."
+    },
+    {
+      "produce": "pepper",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "persimmon",
+      "available": [10, 11, 12],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "plum",
+      "available": [6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "potato",
+      "available": [3, 4, 5, 6, 7, 8, 9],
+      "storage": [10, 11, 12, 1, 2],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pumpkin",
+      "available": [8, 9, 10, 11, 12, 1],
+      "storage": [2, 3],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["it-peak-season"],
+      "confidence": "medium",
+      "note": "The ministry’s calendar also lists months outside this range."
+    },
+    {
+      "produce": "redcurrant",
+      "available": [6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spinach",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spring-onion",
+      "available": [3, 4, 5],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [4, 5, 6, 7],
+      "sources": ["it-peak-season"],
+      "confidence": "medium",
+      "note": "The ministry’s calendar also lists months outside this range."
+    },
+    {
+      "produce": "tomato",
+      "available": [5, 6, 7, 8, 9],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "watercress",
+      "available": [3, 4, 5, 6, 7, 9, 10, 11],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "watermelon",
+      "available": [6, 7, 8],
+      "sources": ["it-peak-season"],
+      "confidence": "medium"
+    }
+  ]
+}

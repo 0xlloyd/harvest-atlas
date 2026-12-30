@@ -1,0 +1,152 @@
+{
+  "region": "PT",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "apricot",
+      "available": [5, 6, 7],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 6, 7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "cucumber",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "fig",
+      "available": [6, 7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "green-bean",
+      "available": [7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "leek",
+      "available": [7, 8, 9, 10, 11, 12, 1],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "lemon",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record. Listed for every month, so stored or protected crops are probably included."
+    },
+    {
+      "produce": "melon",
+      "available": [7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "orange",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "pomegranate",
+      "available": [9, 10, 11, 12],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "potato",
+      "available": [4, 5, 6, 7, 9, 10, 11, 12],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "raspberry",
+      "available": [7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "spinach",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "strawberry",
+      "available": [4, 5, 6, 7, 8],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "watercress",
+      "available": [10, 11, 12, 2, 3, 4, 5],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    },
+    {
+      "produce": "watermelon",
+      "available": [7, 8, 9],
+      "sources": ["pt-ekonomista-epoca", "pt-peak-season-eufic"],
+      "confidence": "low",
+      "note": "Months given by both the Portuguese list and the country record."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "region": "BE",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [4, 5, 6, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "artichoke",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "asparagus",
+      "available": [3, 4, 5, 6, 7],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "aubergine",
+      "available": [7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "beetroot",
+      "available": [8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "broccoli",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "cabbage",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "carrot",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [5, 6, 7, 9],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "celery",
+      "available": [5, 7, 8, 9, 10, 11, 1, 2],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "chicory",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "chinese-cabbage",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8, 9],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "fennel",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "kale",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "kohlrabi",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "leek",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "lettuce",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11, 1],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "onion",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "parsnip",
+      "available": [9, 10, 11, 12, 1, 2],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "pear",
+      "available": [4, 5, 6, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "pepper",
+      "available": [7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "radish",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "raspberry",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "red-cabbage",
+      "available": [9, 10, 11, 12],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "shallot",
+      "available": [12, 1, 6],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "spinach",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "strawberry",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "swede",
+      "available": [9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8, 9, 10],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "turnip",
+      "available": [4, 6, 9, 10, 11],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    },
+    {
+      "produce": "watercress",
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["be-good-food-brussels", "be-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "The Brussels calendar goes by season and counts stored crops; these are the months the country record also has."
+    }
+  ]
+}

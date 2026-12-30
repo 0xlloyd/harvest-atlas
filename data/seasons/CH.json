@@ -1,0 +1,180 @@
+{
+  "region": "CH",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "apricot",
+      "available": [6, 7, 8, 9],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "artichoke",
+      "available": [7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "asparagus",
+      "available": [4, 5, 6],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "aubergine",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "blackberry",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "broccoli",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "celery",
+      "available": [5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7, 8],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "courgette",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "cucumber",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "fennel",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "gooseberry",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [11, 1, 2, 3],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "pear",
+      "available": [7, 8, 9],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [8, 9, 10, 11, 12, 1, 2],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "raspberry",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "redcurrant",
+      "available": [6, 7, 8, 9],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "rocket",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "strawberry",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [8, 9, 10, 11],
+      "sources": ["ch-blick-saison", "ch-peak-season-eufic"],
+      "confidence": "low",
+      "note": "The two sources agree on when it starts; only the country record says when it ends."
+    }
+  ]
+}

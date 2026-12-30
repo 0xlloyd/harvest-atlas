@@ -1,0 +1,47 @@
+{
+  "region": "IL",
+  "entries": [
+    {
+      "produce": "dragon-fruit",
+      "available": [8],
+      "sources": ["il-shalom-seasons"],
+      "confidence": "low",
+      "note": "Part of the calendar only; summer fruit is given by season."
+    },
+    {
+      "produce": "grape",
+      "available": [6, 7, 8],
+      "sources": ["il-shalom-seasons"],
+      "confidence": "low",
+      "note": "Part of the calendar only; summer fruit is given by season."
+    },
+    {
+      "produce": "melon",
+      "available": [6, 7, 8],
+      "sources": ["il-shalom-seasons"],
+      "confidence": "low",
+      "note": "Part of the calendar only; summer fruit is given by season."
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8],
+      "sources": ["il-shalom-seasons"],
+      "confidence": "low",
+      "note": "Part of the calendar only; summer fruit is given by season."
+    },
+    {
+      "produce": "plum",
+      "available": [6, 7, 8],
+      "sources": ["il-shalom-seasons"],
+      "confidence": "low",
+      "note": "Part of the calendar only; summer fruit is given by season."
+    },
+    {
+      "produce": "pomegranate",
+      "available": [7, 8, 9, 10],
+      "sources": ["il-shalom-seasons"],
+      "confidence": "low",
+      "note": "Part of the calendar only; summer fruit is given by season."
+    }
+  ]
+}

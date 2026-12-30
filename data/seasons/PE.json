@@ -1,0 +1,41 @@
+{
+  "region": "PE",
+  "entries": [
+    {
+      "produce": "avocado",
+      "available": [9, 10, 11, 12, 2, 3, 4, 5],
+      "sources": ["pe-midagri-cosecha"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blueberry",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pe-midagri-cosecha"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [9, 10, 11, 12, 1, 2, 3],
+      "sources": ["pe-midagri-cosecha"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lemon",
+      "available": [2, 3, 4, 5, 6, 7, 8, 9],
+      "sources": ["pe-midagri-cosecha"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mandarin",
+      "available": [2, 3, 4, 5, 6, 7, 8, 9],
+      "sources": ["pe-midagri-cosecha"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mango",
+      "available": [11, 12, 1, 2, 3],
+      "sources": ["pe-midagri-cosecha"],
+      "confidence": "medium"
+    }
+  ]
+}

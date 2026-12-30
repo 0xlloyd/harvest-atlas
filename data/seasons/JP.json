@@ -1,0 +1,124 @@
+{
+  "region": "JP",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [9, 10, 11],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "broad-bean",
+      "available": [3, 4, 5],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "carrot",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "chinese-cabbage",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "daikon",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "grape",
+      "available": [9, 10, 11],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "leek",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "lemon",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "mandarin",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "pea",
+      "available": [3, 4, 5],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10, 11],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "persimmon",
+      "available": [9, 10, 11],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [6, 7, 8],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [9, 10, 11],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "tomato",
+      "available": [6, 7, 8],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    },
+    {
+      "produce": "turnip",
+      "available": [12, 1, 2],
+      "sources": ["jp-maff-seasons"],
+      "confidence": "medium",
+      "note": "The ministry gives the season, not the months."
+    }
+  ]
+}

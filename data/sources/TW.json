@@ -1,0 +1,20 @@
+[
+  {
+    "id": "tw-moa-mango",
+    "title": "Mango",
+    "publisher": "Ministry of Agriculture",
+    "url": "https://eng.moa.gov.tw/ws.php?id=9437",
+    "kind": "government",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": "tw-playbook-fruit",
+    "title": "Understanding fruit seasons",
+    "publisher": "Taiwan Travel Playbook",
+    "url": "https://taiwantravelplaybook.pages.dev/food-culture/fruit-guide/fruit-seasons",
+    "kind": "media",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  }
+]

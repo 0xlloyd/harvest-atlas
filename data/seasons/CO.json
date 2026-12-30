@@ -1,0 +1,143 @@
+{
+  "region": "CO",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [12, 1, 2, 3, 4, 5, 6],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "avocado",
+      "available": [4, 5, 6],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blackberry",
+      "available": [7, 8, 9],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "coconut",
+      "available": [10, 11, 12],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "dragon-fruit",
+      "available": [7, 8, 9],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "feijoa",
+      "available": [1, 2, 3, 4, 5, 6],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "guava",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lime",
+      "available": [1, 2, 3],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [1, 2, 3],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [4, 5, 6, 10, 11, 12],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "melon",
+      "available": [1, 2, 3],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "orange",
+      "available": [1, 2, 3],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "papaya",
+      "available": [4, 5, 6, 10, 11, 12],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "passionfruit",
+      "available": [7, 8, 9],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [1, 2, 3, 4, 5, 6],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "available": [12],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pineapple",
+      "available": [7, 8, 9],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "plum",
+      "available": [5],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "soursop",
+      "available": [4, 5, 6],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [2, 7, 8, 9],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "tamarillo",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [1, 2, 3],
+      "sources": ["co-variedades-calendario"],
+      "confidence": "low"
+    }
+  ]
+}

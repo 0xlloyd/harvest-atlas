@@ -1,0 +1,36 @@
+{
+  "region": "LK",
+  "entries": [
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["lk-experience-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "coconut",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["lk-experience-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "jackfruit",
+      "available": [3, 4, 5, 6, 7, 8, 9],
+      "sources": ["lk-experience-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "peak": [6],
+      "available": [5, 7, 8],
+      "sources": ["lk-experience-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "rambutan",
+      "available": [5, 6, 7, 8],
+      "sources": ["lk-experience-fruit"],
+      "confidence": "low"
+    }
+  ]
+}

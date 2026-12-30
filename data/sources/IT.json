@@ -1,0 +1,12 @@
+[
+  {
+    "id": "it-peak-season",
+    "title": "Peak Season Database: Italian seasons",
+    "publisher": "Nunzio Langiulli",
+    "url": "https://github.com/NunzioLangiulli/peak-season-database",
+    "kind": "other",
+    "licence": "CC-BY-4.0",
+    "accessed": "2026-12-30",
+    "note": "Months where most of its sources agree: WWF Italia, Greenpeace Italia, Altroconsumo, EUFIC and Orto da Coltivare. It also checks them against the ministry’s 2020 calendar for public catering."
+  }
+]

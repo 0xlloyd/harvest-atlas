@@ -1,0 +1,53 @@
+{
+  "region": "BD",
+  "entries": [
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "coconut",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "guava",
+      "available": [7, 8, 9],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "jackfruit",
+      "available": [6, 7, 8, 9],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lychee",
+      "available": [6, 7],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "mango",
+      "available": [6, 7, 8],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sapodilla",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["bd-banglapedia-fruit"],
+      "confidence": "medium"
+    }
+  ]
+}

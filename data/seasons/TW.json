@@ -1,0 +1,120 @@
+{
+  "region": "TW",
+  "entries": [
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "dragon-fruit",
+      "available": [6, 7, 8],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "guava",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "longan",
+      "available": [6, 7, 8],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "loquat",
+      "available": [3],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [12, 1, 2],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["tw-moa-mango"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "orange",
+      "available": [12, 1, 2],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "passionfruit",
+      "available": [6, 7, 8],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [3, 4, 5],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pear",
+      "available": [9, 10, 11],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "persimmon",
+      "available": [9, 10, 11],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pineapple",
+      "peak": [6, 7, 8],
+      "available": [9, 10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "plum",
+      "available": [3, 4, 5],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomelo",
+      "available": [9, 10, 11],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [12, 1, 2],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sugar-apple",
+      "available": [12, 1, 2],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [6, 7, 8],
+      "sources": ["tw-playbook-fruit"],
+      "confidence": "low"
+    }
+  ]
+}

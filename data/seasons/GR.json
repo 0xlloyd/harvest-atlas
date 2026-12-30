@@ -1,0 +1,294 @@
+{
+  "region": "GR",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [8, 9, 10],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "apricot",
+      "available": [5, 6, 7],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "artichoke",
+      "available": [4, 5],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "asparagus",
+      "available": [4, 5, 6],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "aubergine",
+      "available": [7, 8, 9, 10],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "beetroot",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "blackberry",
+      "available": [8, 9],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "broccoli",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "cabbage",
+      "available": [8, 9, 10, 11, 12, 1, 2],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [9, 10, 11, 12, 3],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "celery",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cherry",
+      "available": [5, 6, 7],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chicory",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7, 8, 9],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cucumber",
+      "available": [5, 6, 7],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "fig",
+      "available": [8, 9, 10],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "garlic",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10, 11],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grapefruit",
+      "available": [12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "green-bean",
+      "available": [5, 6, 7],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lemon",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "lettuce",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "loquat",
+      "available": [5, 6],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mandarin",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "melon",
+      "available": [7, 8, 9],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "nectarine",
+      "available": [6, 7, 8],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "okra",
+      "available": [7, 8],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "onion",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "orange",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [3, 4, 5, 6, 7, 8],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "peach",
+      "available": [6, 7, 8],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [7, 8, 9],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pepper",
+      "available": [7, 8, 9, 10],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pomegranate",
+      "available": [10, 11],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "quince",
+      "available": [8, 9, 10],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "spinach",
+      "available": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spring-onion",
+      "available": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "strawberry",
+      "available": [5, 6],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [6, 7, 8, 9],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8, 9, 10, 11],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "turnip",
+      "available": [5, 6, 7],
+      "sources": ["gr-ntua-epoxika"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [6, 7, 8, 9],
+      "sources": ["gr-ntua-epoxika", "gr-peak-season-eufic"],
+      "confidence": "medium"
+    }
+  ]
+}

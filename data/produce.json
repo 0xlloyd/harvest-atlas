@@ -1714,5 +1714,731 @@
         "other": "pastèques"
       }
     }
+  },
+  {
+    "id": "banana",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "banana",
+        "other": "bananas"
+      },
+      "en-US": {
+        "one": "banana",
+        "other": "bananas"
+      },
+      "en-AU": {
+        "one": "banana",
+        "other": "bananas"
+      },
+      "fr-FR": {
+        "one": "banane",
+        "other": "bananes"
+      }
+    }
+  },
+  {
+    "id": "cassava",
+    "category": "vegetable",
+    "names": {
+      "en-GB": {
+        "one": "cassava",
+        "other": "cassava"
+      },
+      "en-US": {
+        "one": "cassava",
+        "other": "cassava"
+      },
+      "en-AU": {
+        "one": "cassava",
+        "other": "cassava"
+      },
+      "fr-FR": {
+        "one": "manioc",
+        "other": "maniocs"
+      }
+    }
+  },
+  {
+    "id": "chinese-cabbage",
+    "category": "vegetable",
+    "names": {
+      "en-GB": {
+        "one": "Chinese leaf",
+        "other": "Chinese leaves"
+      },
+      "en-US": {
+        "one": "napa cabbage",
+        "other": "napa cabbages"
+      },
+      "en-AU": {
+        "one": "wombok",
+        "other": "womboks"
+      },
+      "fr-FR": {
+        "one": "chou chinois",
+        "other": "choux chinois"
+      }
+    }
+  },
+  {
+    "id": "coconut",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "coconut",
+        "other": "coconuts"
+      },
+      "en-US": {
+        "one": "coconut",
+        "other": "coconuts"
+      },
+      "en-AU": {
+        "one": "coconut",
+        "other": "coconuts"
+      },
+      "fr-FR": {
+        "one": "noix de coco",
+        "other": "noix de coco"
+      }
+    }
+  },
+  {
+    "id": "cranberry",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "cranberry",
+        "other": "cranberries"
+      },
+      "en-US": {
+        "one": "cranberry",
+        "other": "cranberries"
+      },
+      "en-AU": {
+        "one": "cranberry",
+        "other": "cranberries"
+      },
+      "fr-FR": {
+        "one": "canneberge",
+        "other": "canneberges"
+      }
+    }
+  },
+  {
+    "id": "daikon",
+    "category": "vegetable",
+    "names": {
+      "en-GB": {
+        "one": "daikon",
+        "other": "daikon"
+      },
+      "en-US": {
+        "one": "daikon",
+        "other": "daikon"
+      },
+      "en-AU": {
+        "one": "daikon",
+        "other": "daikon"
+      },
+      "fr-FR": {
+        "one": "radis daikon",
+        "other": "radis daikon"
+      }
+    }
+  },
+  {
+    "id": "date",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "date",
+        "other": "dates"
+      },
+      "en-US": {
+        "one": "date",
+        "other": "dates"
+      },
+      "en-AU": {
+        "one": "date",
+        "other": "dates"
+      },
+      "fr-FR": {
+        "one": "datte",
+        "other": "dattes"
+      }
+    }
+  },
+  {
+    "id": "dragon-fruit",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "dragon fruit",
+        "other": "dragon fruit"
+      },
+      "en-US": {
+        "one": "dragon fruit",
+        "other": "dragon fruit"
+      },
+      "en-AU": {
+        "one": "dragon fruit",
+        "other": "dragon fruit"
+      },
+      "fr-FR": {
+        "one": "fruit du dragon",
+        "other": "fruits du dragon"
+      }
+    }
+  },
+  {
+    "id": "durian",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "durian",
+        "other": "durians"
+      },
+      "en-US": {
+        "one": "durian",
+        "other": "durians"
+      },
+      "en-AU": {
+        "one": "durian",
+        "other": "durians"
+      },
+      "fr-FR": {
+        "one": "durian",
+        "other": "durians"
+      }
+    }
+  },
+  {
+    "id": "feijoa",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "feijoa",
+        "other": "feijoas"
+      },
+      "en-US": {
+        "one": "feijoa",
+        "other": "feijoas"
+      },
+      "en-AU": {
+        "one": "feijoa",
+        "other": "feijoas"
+      },
+      "fr-FR": {
+        "one": "feijoa",
+        "other": "feijoas"
+      }
+    }
+  },
+  {
+    "id": "ginger",
+    "category": "vegetable",
+    "names": {
+      "en-GB": {
+        "one": "ginger",
+        "other": "ginger"
+      },
+      "en-US": {
+        "one": "ginger",
+        "other": "ginger"
+      },
+      "en-AU": {
+        "one": "ginger",
+        "other": "ginger"
+      },
+      "fr-FR": {
+        "one": "gingembre",
+        "other": "gingembre"
+      }
+    }
+  },
+  {
+    "id": "guava",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "guava",
+        "other": "guavas"
+      },
+      "en-US": {
+        "one": "guava",
+        "other": "guavas"
+      },
+      "en-AU": {
+        "one": "guava",
+        "other": "guavas"
+      },
+      "fr-FR": {
+        "one": "goyave",
+        "other": "goyaves"
+      }
+    }
+  },
+  {
+    "id": "jackfruit",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "jackfruit",
+        "other": "jackfruit"
+      },
+      "en-US": {
+        "one": "jackfruit",
+        "other": "jackfruit"
+      },
+      "en-AU": {
+        "one": "jackfruit",
+        "other": "jackfruit"
+      },
+      "fr-FR": {
+        "one": "fruit du jacquier",
+        "other": "fruits du jacquier"
+      }
+    }
+  },
+  {
+    "id": "longan",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "longan",
+        "other": "longans"
+      },
+      "en-US": {
+        "one": "longan",
+        "other": "longans"
+      },
+      "en-AU": {
+        "one": "longan",
+        "other": "longans"
+      },
+      "fr-FR": {
+        "one": "longane",
+        "other": "longanes"
+      }
+    }
+  },
+  {
+    "id": "loquat",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "loquat",
+        "other": "loquats"
+      },
+      "en-US": {
+        "one": "loquat",
+        "other": "loquats"
+      },
+      "en-AU": {
+        "one": "loquat",
+        "other": "loquats"
+      },
+      "fr-FR": {
+        "one": "nèfle du Japon",
+        "other": "nèfles du Japon"
+      }
+    }
+  },
+  {
+    "id": "lychee",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "lychee",
+        "other": "lychees"
+      },
+      "en-US": {
+        "one": "lychee",
+        "other": "lychees"
+      },
+      "en-AU": {
+        "one": "lychee",
+        "other": "lychees"
+      },
+      "fr-FR": {
+        "one": "litchi",
+        "other": "litchis"
+      }
+    }
+  },
+  {
+    "id": "mangosteen",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "mangosteen",
+        "other": "mangosteens"
+      },
+      "en-US": {
+        "one": "mangosteen",
+        "other": "mangosteens"
+      },
+      "en-AU": {
+        "one": "mangosteen",
+        "other": "mangosteens"
+      },
+      "fr-FR": {
+        "one": "mangoustan",
+        "other": "mangoustans"
+      }
+    }
+  },
+  {
+    "id": "nashi",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "nashi pear",
+        "other": "nashi pears"
+      },
+      "en-US": {
+        "one": "Asian pear",
+        "other": "Asian pears"
+      },
+      "en-AU": {
+        "one": "nashi pear",
+        "other": "nashi pears"
+      },
+      "fr-FR": {
+        "one": "nashi",
+        "other": "nashis"
+      }
+    }
+  },
+  {
+    "id": "papaya",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "papaya",
+        "other": "papayas"
+      },
+      "en-US": {
+        "one": "papaya",
+        "other": "papayas"
+      },
+      "en-AU": {
+        "one": "papaya",
+        "other": "papayas"
+      },
+      "fr-FR": {
+        "one": "papaye",
+        "other": "papayes"
+      }
+    }
+  },
+  {
+    "id": "persimmon",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "persimmon",
+        "other": "persimmons"
+      },
+      "en-US": {
+        "one": "persimmon",
+        "other": "persimmons"
+      },
+      "en-AU": {
+        "one": "persimmon",
+        "other": "persimmons"
+      },
+      "fr-FR": {
+        "one": "kaki",
+        "other": "kakis"
+      }
+    }
+  },
+  {
+    "id": "pineapple",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "pineapple",
+        "other": "pineapples"
+      },
+      "en-US": {
+        "one": "pineapple",
+        "other": "pineapples"
+      },
+      "en-AU": {
+        "one": "pineapple",
+        "other": "pineapples"
+      },
+      "fr-FR": {
+        "one": "ananas",
+        "other": "ananas"
+      }
+    }
+  },
+  {
+    "id": "pomelo",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "pomelo",
+        "other": "pomelos"
+      },
+      "en-US": {
+        "one": "pomelo",
+        "other": "pomelos"
+      },
+      "en-AU": {
+        "one": "pomelo",
+        "other": "pomelos"
+      },
+      "fr-FR": {
+        "one": "pamplemousse chinois",
+        "other": "pamplemousses chinois"
+      }
+    }
+  },
+  {
+    "id": "rambutan",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "rambutan",
+        "other": "rambutans"
+      },
+      "en-US": {
+        "one": "rambutan",
+        "other": "rambutans"
+      },
+      "en-AU": {
+        "one": "rambutan",
+        "other": "rambutans"
+      },
+      "fr-FR": {
+        "one": "ramboutan",
+        "other": "ramboutans"
+      }
+    }
+  },
+  {
+    "id": "salak",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "salak",
+        "other": "salaks"
+      },
+      "en-US": {
+        "one": "salak",
+        "other": "salaks"
+      },
+      "en-AU": {
+        "one": "salak",
+        "other": "salaks"
+      },
+      "fr-FR": {
+        "one": "salak",
+        "other": "salaks"
+      }
+    }
+  },
+  {
+    "id": "sapodilla",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "sapodilla",
+        "other": "sapodillas"
+      },
+      "en-US": {
+        "one": "sapodilla",
+        "other": "sapodillas"
+      },
+      "en-AU": {
+        "one": "sapodilla",
+        "other": "sapodillas"
+      },
+      "fr-FR": {
+        "one": "sapotille",
+        "other": "sapotilles"
+      }
+    }
+  },
+  {
+    "id": "soursop",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "soursop",
+        "other": "soursops"
+      },
+      "en-US": {
+        "one": "soursop",
+        "other": "soursops"
+      },
+      "en-AU": {
+        "one": "soursop",
+        "other": "soursops"
+      },
+      "fr-FR": {
+        "one": "corossol",
+        "other": "corossols"
+      }
+    }
+  },
+  {
+    "id": "star-apple",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "star apple",
+        "other": "star apples"
+      },
+      "en-US": {
+        "one": "star apple",
+        "other": "star apples"
+      },
+      "en-AU": {
+        "one": "star apple",
+        "other": "star apples"
+      },
+      "fr-FR": {
+        "one": "caïmite",
+        "other": "caïmites"
+      }
+    }
+  },
+  {
+    "id": "starfruit",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "starfruit",
+        "other": "starfruit"
+      },
+      "en-US": {
+        "one": "starfruit",
+        "other": "starfruit"
+      },
+      "en-AU": {
+        "one": "starfruit",
+        "other": "starfruit"
+      },
+      "fr-FR": {
+        "one": "carambole",
+        "other": "caramboles"
+      }
+    }
+  },
+  {
+    "id": "sugar-apple",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "sugar apple",
+        "other": "sugar apples"
+      },
+      "en-US": {
+        "one": "sugar apple",
+        "other": "sugar apples"
+      },
+      "en-AU": {
+        "one": "sugar apple",
+        "other": "sugar apples"
+      },
+      "fr-FR": {
+        "one": "pomme cannelle",
+        "other": "pommes cannelles"
+      }
+    }
+  },
+  {
+    "id": "tamarillo",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "tamarillo",
+        "other": "tamarillos"
+      },
+      "en-US": {
+        "one": "tamarillo",
+        "other": "tamarillos"
+      },
+      "en-AU": {
+        "one": "tamarillo",
+        "other": "tamarillos"
+      },
+      "fr-FR": {
+        "one": "tamarillo",
+        "other": "tamarillos"
+      }
+    }
+  },
+  {
+    "id": "tamarind",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "tamarind",
+        "other": "tamarinds"
+      },
+      "en-US": {
+        "one": "tamarind",
+        "other": "tamarinds"
+      },
+      "en-AU": {
+        "one": "tamarind",
+        "other": "tamarinds"
+      },
+      "fr-FR": {
+        "one": "tamarin",
+        "other": "tamarins"
+      }
+    }
+  },
+  {
+    "id": "wax-apple",
+    "category": "fruit",
+    "names": {
+      "en-GB": {
+        "one": "wax apple",
+        "other": "wax apples"
+      },
+      "en-US": {
+        "one": "wax apple",
+        "other": "wax apples"
+      },
+      "en-AU": {
+        "one": "wax apple",
+        "other": "wax apples"
+      },
+      "fr-FR": {
+        "one": "jamalac",
+        "other": "jamalacs"
+      }
+    }
+  },
+  {
+    "id": "yam",
+    "category": "vegetable",
+    "names": {
+      "en-GB": {
+        "one": "yam",
+        "other": "yams"
+      },
+      "en-US": {
+        "one": "yam",
+        "other": "yams"
+      },
+      "en-AU": {
+        "one": "yam",
+        "other": "yams"
+      },
+      "fr-FR": {
+        "one": "igname",
+        "other": "ignames"
+      }
+    }
   }
 ]

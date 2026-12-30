@@ -1,0 +1,125 @@
+{
+  "region": "GH",
+  "entries": [
+    {
+      "produce": "aubergine",
+      "available": [7, 8, 9],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "avocado",
+      "peak": [11],
+      "available": [10, 12],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "banana",
+      "available": [7, 8, 9],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "cabbage",
+      "available": [1, 2, 3],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "cassava",
+      "available": [10, 11, 12],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "grapefruit",
+      "available": [1, 2, 3],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "guava",
+      "available": [7, 8, 9],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "mango",
+      "available": [4, 5, 6],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "okra",
+      "available": [7, 8, 9],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "orange",
+      "available": [1, 2, 3],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "papaya",
+      "available": [4, 5, 6],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "pineapple",
+      "available": [1, 2, 3],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "spinach",
+      "available": [4, 5, 6],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [10, 11, 12],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "tomato",
+      "available": [1, 2],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    },
+    {
+      "produce": "watermelon",
+      "available": [4, 5, 6],
+      "sources": ["gh-greenviews-seasonal"],
+      "confidence": "low",
+      "note": "The source goes by quarter of the year."
+    }
+  ]
+}

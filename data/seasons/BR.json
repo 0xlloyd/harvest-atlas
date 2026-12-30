@@ -1,0 +1,201 @@
+{
+  "region": "BR",
+  "entries": [
+    {
+      "produce": "avocado",
+      "peak": [5, 6, 7, 8],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "dragon-fruit",
+      "peak": [1, 2, 3, 4],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "feijoa",
+      "peak": [5],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "fig",
+      "peak": [12, 1, 2, 3],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "grape",
+      "peak": [12, 1],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "guava",
+      "peak": [1, 2, 3, 4],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "jackfruit",
+      "peak": [11, 12, 1, 2, 3],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "longan",
+      "peak": [2, 3],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "loquat",
+      "peak": [8, 9, 10],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "lychee",
+      "peak": [12, 1],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "mandarin",
+      "peak": [4, 5, 6, 7],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "mango",
+      "peak": [10, 11, 12, 1],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "mangosteen",
+      "peak": [4, 5],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "nectarine",
+      "peak": [11, 12],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "orange",
+      "peak": [1, 2, 3],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "passionfruit",
+      "peak": [9, 10],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "peach",
+      "peak": [11, 12, 1],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "persimmon",
+      "peak": [3, 4, 5, 6],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "pineapple",
+      "peak": [10, 11, 12],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "plum",
+      "peak": [12, 1],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "rambutan",
+      "peak": [4, 6, 7],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "sapodilla",
+      "peak": [9, 10],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "soursop",
+      "peak": [4, 5],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "starfruit",
+      "peak": [1, 2, 5, 6, 7],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "strawberry",
+      "peak": [8, 9],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "sugar-apple",
+      "peak": [1, 2],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "tamarillo",
+      "peak": [4, 5],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    },
+    {
+      "produce": "tamarind",
+      "peak": [10, 1, 2],
+      "sources": ["br-fruitlore"],
+      "confidence": "medium",
+      "note": "The months São Paulo’s wholesale market sells most; the full season is longer."
+    }
+  ]
+}

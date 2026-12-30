@@ -1,0 +1,326 @@
+{
+  "region": "CA-ON",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "apricot",
+      "available": [7, 8],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "artichoke",
+      "available": [8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "asparagus",
+      "available": [5, 6],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "aubergine",
+      "available": [8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "beetroot",
+      "available": [7, 8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackcurrant",
+      "available": [7, 8],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed as currants."
+    },
+    {
+      "produce": "blueberry",
+      "available": [7, 8, 9],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broccoli",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "butternut-squash",
+      "available": [8, 9, 10, 11, 12, 1],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed as winter squash."
+    },
+    {
+      "produce": "cabbage",
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "carrot",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "cauliflower",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cherry",
+      "available": [7, 8],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chinese-cabbage",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cranberry",
+      "available": [8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cucumber",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Field-grown months only; Ontario greenhouses supply it all year."
+    },
+    {
+      "produce": "daikon",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "garlic",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "gooseberry",
+      "available": [7, 8],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kale",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "leek",
+      "available": [8, 9, 10, 11, 12, 1, 2],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "lettuce",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Field-grown months only; Ontario greenhouses supply it all year."
+    },
+    {
+      "produce": "melon",
+      "available": [8, 9],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "nectarine",
+      "available": [8, 9],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "onion",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "parsnip",
+      "available": [8, 9, 10, 11, 12, 1, 2, 3, 4],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "peach",
+      "available": [7, 8, 9],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [8, 9, 10, 11, 12, 1, 2],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pepper",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Field-grown months only; Ontario greenhouses supply it all year."
+    },
+    {
+      "produce": "plum",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "pumpkin",
+      "available": [9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "redcurrant",
+      "available": [7, 8],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed as currants."
+    },
+    {
+      "produce": "rhubarb",
+      "available": [4, 5, 6],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Forced rhubarb comes in March to May."
+    },
+    {
+      "produce": "spinach",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spring-onion",
+      "available": [6, 7, 8, 9, 10, 11],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Field-grown months only; Ontario greenhouses supply it all year."
+    },
+    {
+      "produce": "swede",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "sweet-potato",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "tomato",
+      "available": [7, 8, 9, 10],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium",
+      "note": "Field-grown months only; Ontario greenhouses supply it all year."
+    },
+    {
+      "produce": "watermelon",
+      "available": [7, 8, 9],
+      "sources": ["ca-foodland-ontario"],
+      "confidence": "medium"
+    }
+  ]
+}

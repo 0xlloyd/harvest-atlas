@@ -1,0 +1,95 @@
+{
+  "region": "KH",
+  "entries": [
+    {
+      "produce": "banana",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "coconut",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "durian",
+      "available": [5, 6, 7],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "guava",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "jackfruit",
+      "peak": [3, 4, 5],
+      "available": [6, 7, 8, 9, 10, 11, 12, 1, 2],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "longan",
+      "peak": [7, 8, 9],
+      "available": [10, 11, 12],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mango",
+      "peak": [2, 3, 4],
+      "available": [12, 1, 5],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "mangosteen",
+      "peak": [5, 6, 7],
+      "available": [8],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "papaya",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "pomelo",
+      "available": [10, 11, 12, 1, 2, 3, 4],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "rambutan",
+      "peak": [6, 7, 8],
+      "available": [5],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "sapodilla",
+      "available": [9, 10, 11],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "star-apple",
+      "peak": [1, 2],
+      "available": [12],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [11, 12, 1, 2, 3, 4],
+      "sources": ["kh-cambodia-recipe"],
+      "confidence": "low"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "region": "TH",
+  "entries": [
+    {
+      "produce": "durian",
+      "peak": [5, 6, 7, 8],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "longan",
+      "peak": [7, 8],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "lychee",
+      "peak": [3, 4, 5, 6],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "mango",
+      "peak": [3, 4, 5],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "mangosteen",
+      "peak": [5, 6, 7, 8, 9],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "pomelo",
+      "peak": [7],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "rambutan",
+      "peak": [5, 6, 7, 8],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    },
+    {
+      "produce": "salak",
+      "peak": [7, 8],
+      "sources": ["th-visit-thailand-fruits"],
+      "confidence": "low",
+      "note": "Only the best months are given; the full season is longer."
+    }
+  ]
+}

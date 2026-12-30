@@ -1,0 +1,21 @@
+[
+  {
+    "id": "pl-krzyzowa-kalendarz",
+    "title": "Porozmawiajmy o jedzeniu: kalendarz",
+    "publisher": "Fundacja „Krzyżowa” dla Porozumienia Europejskiego",
+    "url": "https://www.krzyzowa.pl/images/2025/publikacje/%C5%BBywno%C5%9B%C4%87%20-%20w%20ogrodzie%20i%20kuchni/Porozmawiajmy%20o%20jedzeniu_kalendarz.pdf",
+    "kind": "nonprofit",
+    "licence": "unknown",
+    "accessed": "2026-12-30"
+  },
+  {
+    "id": "pl-peak-season-eufic",
+    "title": "Peak Season Database: months by country",
+    "publisher": "Nunzio Langiulli, from the EUFIC map of seasonal fruit and vegetables in Europe",
+    "url": "https://github.com/NunzioLangiulli/peak-season-database",
+    "kind": "other",
+    "licence": "CC-BY-4.0",
+    "accessed": "2026-12-30",
+    "note": "The country months in this database come from a map by EUFIC, which reserves its rights. The atlas uses them only to confirm another source."
+  }
+]

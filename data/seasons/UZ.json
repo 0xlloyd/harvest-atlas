@@ -1,0 +1,29 @@
+{
+  "region": "UZ",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["uz-euronews-harvests"],
+      "confidence": "low"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10, 11],
+      "sources": ["uz-euronews-harvests"],
+      "confidence": "low"
+    },
+    {
+      "produce": "melon",
+      "available": [7, 8],
+      "sources": ["uz-euronews-harvests"],
+      "confidence": "low"
+    },
+    {
+      "produce": "watermelon",
+      "available": [7, 8],
+      "sources": ["uz-euronews-harvests"],
+      "confidence": "low"
+    }
+  ]
+}

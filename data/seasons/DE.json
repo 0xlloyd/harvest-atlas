@@ -1,0 +1,356 @@
+{
+  "region": "DE",
+  "entries": [
+    {
+      "produce": "apple",
+      "available": [8, 9, 10],
+      "storage": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "apricot",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "asparagus",
+      "available": [3, 4, 5, 6],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "aubergine",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "The earliest months are likely grown under cover; the source does not say."
+    },
+    {
+      "produce": "beetroot",
+      "available": [6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackberry",
+      "available": [7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blackcurrant",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "blueberry",
+      "available": [7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broad-bean",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "broccoli",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "brussels-sprout",
+      "available": [9, 10, 11, 12, 1, 2],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cabbage",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3, 4],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "carrot",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3, 4],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cauliflower",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celeriac",
+      "available": [6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "celery",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chard",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cherry",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "chinese-cabbage",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "courgette",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "cucumber",
+      "available": [4, 5, 6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "The earliest months are likely grown under cover; the source does not say."
+    },
+    {
+      "produce": "fennel",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "garlic",
+      "available": [6, 7, 8, 9],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "gooseberry",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "grape",
+      "available": [8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "green-bean",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "jerusalem-artichoke",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kale",
+      "available": [10, 11, 12, 1, 2, 3],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "kohlrabi",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "leek",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "lettuce",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "The earliest months are likely grown under cover; the source does not say."
+    },
+    {
+      "produce": "nectarine",
+      "available": [8, 9],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "onion",
+      "available": [6, 7, 8, 9, 10],
+      "storage": [11, 12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "parsnip",
+      "available": [9, 10, 11],
+      "storage": [12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pea",
+      "available": [6, 7, 8, 9],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "peach",
+      "available": [7, 8, 9],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pear",
+      "available": [8, 9, 10],
+      "storage": [11, 12, 1, 2],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pepper",
+      "available": [6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "The earliest months are likely grown under cover; the source does not say."
+    },
+    {
+      "produce": "plum",
+      "available": [8, 9],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "potato",
+      "available": [6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "pumpkin",
+      "available": [7, 8, 9, 10],
+      "storage": [11, 12, 1, 2],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "quince",
+      "available": [10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "radish",
+      "available": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "raspberry",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "red-cabbage",
+      "available": [6, 7, 8, 9, 10, 11],
+      "storage": [12, 1, 2, 3, 4, 5],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "redcurrant",
+      "available": [6, 7, 8],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rhubarb",
+      "available": [2, 3, 4, 5, 6],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "rocket",
+      "available": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "Listed for every month: the source does not separate fresh harvest from stored or protected crops."
+    },
+    {
+      "produce": "spinach",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "spring-onion",
+      "available": [4, 5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "strawberry",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "The earliest months are likely grown under cover; the source does not say."
+    },
+    {
+      "produce": "swede",
+      "available": [9, 10, 11],
+      "storage": [12, 1, 2, 3, 4],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "sweetcorn",
+      "available": [8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    },
+    {
+      "produce": "tomato",
+      "available": [5, 6, 7, 8, 9, 10],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium",
+      "note": "The earliest months are likely grown under cover; the source does not say."
+    },
+    {
+      "produce": "turnip",
+      "available": [5, 6, 7, 8, 9, 10, 11],
+      "sources": ["de-verbraucherzentrale"],
+      "confidence": "medium"
+    }
+  ]
+}
