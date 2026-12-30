@@ -1,0 +1,92 @@
+import { atlas, MONTHS } from 'harvest-atlas';
+import { describe, expect, it } from 'vitest';
+import { drawn, svgOf } from '../src/art';
+import raw from '../src/geo.json';
+import {
+  countIn,
+  cropName,
+  cropPlaces,
+  monthRanges,
+  parseHash,
+  places,
+  regionMonth,
+  seasonName,
+  step,
+} from '../src/season';
+
+const geo = raw as unknown as { near: Array<{ id: string }>; slots: Record<string, unknown[]> };
+
+describe('coverage', () => {
+  it('has a drawing for every crop in the atlas', () => {
+    expect(atlas.produce().filter((p) => !drawn(p.id))).toEqual([]);
+    for (const p of atlas.produce()) expect(svgOf(p.id)).not.toMatch(/NaN|undefined/);
+  });
+
+  it('can grow crops in every region with a calendar', () => {
+    expect(places).toHaveLength(atlas.regionsWithData().length);
+    expect(places.filter((p) => !geo.slots[p.code]?.length)).toEqual([]);
+  });
+
+  it('only outlines regions the atlas knows', () => {
+    expect(geo.near.filter((f) => !atlas.getRegion(f.id))).toEqual([]);
+  });
+});
+
+describe('seasons', () => {
+  it('turns the year over for the south', () => {
+    expect(seasonName(12, 'north')).toBe('winter');
+    expect(seasonName(12, 'south')).toBe('summer');
+    expect(seasonName(4, 'south')).toBe('autumn');
+    expect(step(12, 1)).toBe(1);
+    expect(step(1, -1)).toBe(12);
+  });
+
+  it('counts what the library says is in season', () => {
+    for (const p of places)
+      for (const m of MONTHS) {
+        const now = regionMonth(p.code, m);
+        expect(now.peak.length + now.available.length).toBe(countIn(p.code, m));
+      }
+  });
+
+  it('lists arrivals and departures against next month', () => {
+    const may = regionMonth('GB', 5);
+    const june = atlas.inSeason('GB', 6).map((i) => i.produce.id);
+    expect(may.arriving.every((i) => june.includes(i.produce.id))).toBe(true);
+    expect(may.leaving.every((i) => !june.includes(i.produce.id))).toBe(true);
+    expect(may.arriving.length).toBeGreaterThan(0);
+  });
+
+  it('lists only places with their own record of a crop', () => {
+    const found = cropPlaces('strawberry');
+    expect(found.length).toBeGreaterThan(5);
+    for (const { region } of found)
+      expect(atlas.seasonOf('strawberry', region.code)?.region).toBe(region.code);
+  });
+});
+
+describe('words', () => {
+  it('writes months as ranges, across the new year too', () => {
+    expect(monthRanges([1, 2, 11, 12])).toBe('November to February');
+    expect(monthRanges([5])).toBe('May');
+    expect(monthRanges([3, 4, 9])).toBe('March to April, September');
+    expect(monthRanges([...MONTHS])).toBe('all year');
+  });
+
+  it('uses the words people use there', () => {
+    expect(cropName('aubergine', atlas.getRegion('US-CA')).name).toBe('eggplants');
+    expect(cropName('aubergine', atlas.getRegion('FR'))).toEqual({
+      name: 'aubergines',
+      local: undefined,
+    });
+    expect(cropName('strawberry', atlas.getRegion('FR')).local).toBe('fraises');
+  });
+
+  it('reads links and ignores ones it does not know', () => {
+    expect(parseHash('#us-ca')).toEqual({ region: 'US-CA' });
+    expect(parseHash('#crop-fig')).toEqual({ crop: 'fig' });
+    expect(parseHash('#crop-nope')).toEqual({});
+    expect(parseHash('#elsewhere')).toEqual({});
+    expect(parseHash('')).toEqual({});
+  });
+});

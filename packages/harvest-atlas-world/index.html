@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harvest Atlas world</title>
+    <meta
+      name="description"
+      content="An animated globe of what is in season, region by region and month by month."
+    />
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage">
+        <canvas id="globe" aria-hidden="true"></canvas>
+        <p id="where" aria-hidden="true"></p>
+        <div id="tip" hidden></div>
+        <div id="tools">
+          <button type="button" id="in" aria-label="Zoom in">
+            <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+              <path
+                d="M10 3v14M3 10h14"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <button type="button" id="out" aria-label="Zoom out">
+            <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+              <path d="M3 10h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+            </svg>
+          </button>
+          <button type="button" id="still" aria-label="Pause background motion">
+            <svg class="stop" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+              <path
+                d="M2 7q4-4 8 0t8 0M2 13q4-4 8 0t8 0"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg class="go" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+              <path
+                d="M2 7q4-4 8 0t8 0M2 13q4-4 8 0t8 0M4 17L16 3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="year">
+        <button type="button" id="play">
+          <svg class="go" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+            <path d="M5 3v14l12-7z" fill="currentColor" />
+          </svg>
+          <svg class="stop" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+            <path d="M4 3h4v14H4zM12 3h4v14h-4z" fill="currentColor" />
+          </svg>
+          <span>Play the year</span>
+        </button>
+        <div id="months" role="group" aria-label="Month"></div>
+      </div>
+      <main id="panel"></main>
+    </div>
+    <datalist id="crops"></datalist>
+    <p id="live" class="sr" role="status"></p>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
