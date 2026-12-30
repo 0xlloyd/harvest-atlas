@@ -62,7 +62,7 @@ const STANDS: Array<[code: string, at: [number, number], stalk: [number, number]
   ['AU-TAS', [146.7, -42.2], [24, -14]],
 ];
 const COUNTRY_LABELS: Array<[string, string, [number, number], dx: number, dy: number]> = [
-  ['US', 'United States', [-97, 38], 0, 34],
+  ['US', 'United States', [-97, 38], -48, 40],
   ['IE', 'Ireland', [-8, 53.2], -46, 6],
   ['GB', 'United Kingdom', [-2, 54], 76, -6],
   ['FR', 'France', [2.5, 46.5], -32, 20],
